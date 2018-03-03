@@ -1,3 +1,4 @@
-Welcome to the SMLHelper wiki!
+# SML Helper
+In order to get started, first reference SMLHelper.dll located in QMods/Modding Helper/SMLHelper.dll
 
-Use the Table Of Contents on the right to get started!
+Then, you can follow the tutorials on the right to get started!
