@@ -13,7 +13,7 @@ This is the name of the tab, which will appear when you hover over it using the 
 This defines in which Crafter the tab will be in (Fabricator, Workbench, SeamothUpgrades (which is Vehicle Upgrades Fabricator), etc).
 
 **sprite**
-This is the sprite that will be shown on the tab. You can refer to the `Adding custom icons` page to get to know how to manipulate sprites using Unity. Just don't add it to the `CustomSpriteHandler` at the hand, since the `CustomCraftTab` takes care of that for us!
+This is the sprite that will be shown on the tab. You can refer to the `Adding custom icons` page to get to know how to manipulate sprites using Unity. Just don't add it to the `CustomSpriteHandler` at the end, since the `CustomCraftTab` takes care of that for us!
 
 At the end, this is what'll you have:
 ```csharp
