@@ -21,12 +21,12 @@ Once you have set all of these values, you can finally add them to the `CraftDat
 ```csharp
 CraftDataPatcher.customTechData.Add(techType, techData);
 ```
-Congratulations, you have defined the ingredients! But you're not done yet! You still have the `CraftTree` patching left to do! Luckily, that is very easy to do. But it can be hard to new-comers. The first thing you will have to do is open dnSpy, go to Assembly-CSharp -> CraftTree.cs and look where you want to add your new item (At this moment, you can only add new items to the Fabricator, so just look in the `FabricatorScheme` method). This can be in Electronics, AdvancedMaterials, wherever. For the purposes of this tutorial, I will add it to BasicMaterials:
+Congratulations, you have defined the ingredients! But you're not done yet! You still have the `CraftTree` patching left to do! Luckily, that is very easy to do. But it can be hard to new-comers. The first thing you will have to do is open dnSpy, go to Assembly-CSharp -> CraftTree.cs and look where you want to add your new item. First, you'll need to choose in what crafter you'll add it (Fabricator, Workbench, or any other). Then, you will need to choose where, in that crafter, you'll add it. This can be in Electronics, AdvancedMaterials, wherever. For the purposes of this tutorial, I will add it to BasicMaterials:
 
 ![](https://imgur.com/wPboAVL.png)
 Alright, now we know where we'll add it. Now we need to formulate the **path**. From the above photo, we can see the path is `Resources/BasicMaterials`. At the end, we also need to add our TechType `name` (remember that? last tutorial), so at the end the path is `Resources/BasicMaterials/WarpCannon` (if your TechType name was WarpCannon). <br />
 Great, now we have out path too! Now we can easily add it to the Dictionary of `customCraftNodes`:
 ```csharp
-CraftTreePatcher.customCraftNodes.Add("Resources/BasicMaterials/WarpCannon", techType);
+CraftTreePatcher.customNodes.Add(new CustomCraftNode(techType, CraftScheme.Fabricator, "Resources/BasicMaterials/WarpCannon"));
 ```
 Congratulations! If everything went right, you should have it appear on your Fabricator!
