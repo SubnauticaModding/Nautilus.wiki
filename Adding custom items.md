@@ -4,6 +4,8 @@ The game has a built-in enum called `TechType`. It contains nearly all of the ob
 ## How can I add my own items?
 To add your own items, you need to call `TechTypeHandler.AddTechType()`
 
+### Overloads
+
 There are three overloads for this method
 
 1. `TechTypeHandler.AddTechType(internalName, displayName, tooltip, unlockAtStart = true)`
