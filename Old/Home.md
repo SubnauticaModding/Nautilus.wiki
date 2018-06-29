@@ -1,4 +1,4 @@
-### This wiki is currently getting prepared for the `2.0` update!
+## This wiki is currently getting prepared for the `2.0` update!
 To view the old wiki, navigate to the `Old` header in the sidebar
 
 ### Welcome to the official wiki for SMLHelper! (Also known as Modding Helper)
