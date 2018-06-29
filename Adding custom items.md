@@ -8,9 +8,11 @@ To add your own items, you need to call `TechTypeHandler.AddTechType()`
 
 There are three overloads for this method
 
-1. `TechTypeHandler.AddTechType(internalName, displayName, tooltip, unlockAtStart = true)`
-2. `TechTypeHandler.AddTechType(internalName, displayName, tooltip, [Atlas.Sprite] sprite, unlockAtStart = true)`
-3. `TechTypeHandler.AddTechType(internalName, displayName, tooltip, [UnityEngine.Sprite] sprite, unlockAtStart = true)`
+```csharp
+TechTypeHandler.AddTechType(internalName, displayName, tooltip, unlockAtStart = true)
+TechTypeHandler.AddTechType(internalName, displayName, tooltip, [Atlas.Sprite] sprite, unlockAtStart = true)
+TechTypeHandler.AddTechType(internalName, displayName, tooltip, [UnityEngine.Sprite] sprite, unlockAtStart = true)
+```
 
 ### Parameters
 
