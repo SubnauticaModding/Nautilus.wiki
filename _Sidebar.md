@@ -7,4 +7,8 @@
 * [Adding custom icons](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-icons)
 * [Adding custom tabs to crafters](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-tabs-to-crafters)
 ***
+### Basic
+* [Adding custom items](https://github.com/ahk1221/wiki/Adding-custom-items)
+
+***
 ### MORE COMING SOON
