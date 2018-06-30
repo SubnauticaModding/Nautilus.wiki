@@ -25,8 +25,6 @@ Example: `craftAmount = 1`
 * `[List<Ingredient>] Ingredients` is a `List` of `Ingredient` classes, which are also located in the `SMLHelper.V2.Crafting` namespace. These items will be needed to craft the resulting item. An ingredient class can be initialized with the `new` keyword, and takes in a `TechType` for the item and an `amount` for the amount needed. You can also use custom items.
 
 Example:
-
-`var WarpBattery = TechTypeHandler.AddTechType("WarpBattery", "Warp Battery", "A battery that powers Warp Cannons.");`
  
 ```csharp
 Ingredients = new List<Ingredient>()
@@ -37,6 +35,9 @@ Ingredients = new List<Ingredient>()
     new Ingredient(TechType.Kyanite, 1)
 }
 ```
+
+where `WarpBattery` is:
+`TechTypeHandler.AddTechType("WarpBattery", "Warp Battery", "A battery that powers Warp Cannons.");`
 
 * `[List<TechType>] LinkedItems` is a `List` of `TechType` values. These items will be received alongside the resulting item, when the player crafts it. This is optional, and can be omitted. You can also use custom items
 
@@ -107,6 +108,10 @@ Then all you need to do is add it to the craft tree!
 ```csharp
 <to be done, method might be renamed>
 ```
+
+New
+***
+Old
 
 Once you have set all of these values, you can finally add them to the `CraftDataPatcher` dictionary:
 ```csharp
