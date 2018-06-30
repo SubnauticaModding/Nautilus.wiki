@@ -1,7 +1,7 @@
 ### Introduction
 * [Home](https://github.com/ahk1221/SMLHelper/wiki/Home)
 ***
-### Old
+### Old (will be removed with the 2.0 update)
 * [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-new-Items)
 * [Adding new craft-ables](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-craft-ables)
 * [Adding custom icons](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-icons)
