@@ -5,7 +5,7 @@ To view the old wiki, navigate to the `Old` header in the sidebar
 
 **This wiki will not provide a C# tutorial, nor will it show you on how to set up Visual Studio. (You should know that already)**
 
-**While browsing this wiki, please use the sidebar for page navigation, instead of the Pages tab.**
+**While browsing this wiki, please use the sidebar for page navigation, rather than the Pages tab.**
 
 **Guides should be followed in the order they appear in the sidebar!**
 
