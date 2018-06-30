@@ -16,7 +16,7 @@ TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string
 
 ### Parameters
 
-* `[string] internalName` is the name that will be used internally to reference the item. This is NOT the name that will appear in-game. This string can be used for parsing (`TechType.Parse`), and it is the value that will be returned when is you call `.ToString()`. Also, it can NOT have any spaces or other special characters (like `.`, `,`, ` ` or `-`) in it, or else it will throw an error.
+* `[string] internalName` is the name that will be used internally to reference the item. This is NOT the name that will appear in-game. This string can be used for parsing (`TechType.Parse`), and it is the value that will be returned when is you call `.ToString()`. Also, it can NOT have any spaces or other special characters (like `.`, ` `, `,`, or `-`) in it, or else it will not work.
 
 Example: `WarpCannon`
 
@@ -43,10 +43,12 @@ Example: `AssetBundle.LoadFromFile(@"./QMods/WarpCannon/warpcannon.assets").Load
 ### Usage
 It is also ideal to store the returning `TechType` as it will be used later on in other methods, such as adding it to the Fabricator, adding its sprite, etc.
 
-Using this knowledge, if we wanted to add a pistol, which had the Plasma Cutter sprite, we could do this:
+Using this knowledge, if we wanted to add a warp cannon, which had the propulsion cannon sprite, we could do this:
 
 ```csharp
-var item = TechTypeHandler.AddTechType("X12Pistol", "X12-Pistol", "A close-range weapon", SpriteManager.Get(TechType.LaserCutter));
+var item = TechTypeHandler.AddTechType("WarpCannon", "Warp Cannon", "The Warp Cannon is a tool that allows you to warp 30 meters using Warper technology", SpriteManager.Get(TechType.PropulsionCannon));
 ```
 
 Congratulations! You have successfully added a new item to the game!
+
+(By the way, there is already a Warp Cannon mod made by AHK1221. Check it out [here](https://www.nexusmods.com/subnautica/mods/40))

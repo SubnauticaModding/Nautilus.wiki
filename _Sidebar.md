@@ -9,6 +9,6 @@
 ***
 ### Basic
 * [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-items)
-
+* [Adding custom recipes](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes)
 ***
 ### MORE COMING SOON
