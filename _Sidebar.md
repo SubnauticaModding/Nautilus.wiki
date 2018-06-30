@@ -2,10 +2,10 @@
 * [Home](https://github.com/ahk1221/SMLHelper/wiki/Home)
 ***
 ### Old (will be removed when 2.0 releases)
-* [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-new-Items)
-* [Adding new craft-ables](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-craft-ables)
-* [Adding custom icons](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-icons)
-* [Adding custom tabs to crafters](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-tabs-to-crafters)
+* [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/OLD-Adding-new-Items)
+* [Adding new craft-ables](https://github.com/ahk1221/SMLHelper/wiki/OLD-Adding-custom-craft-ables)
+* [Adding custom icons](https://github.com/ahk1221/SMLHelper/wiki/OLD-Adding-custom-icons)
+* [Adding custom tabs to crafters](https://github.com/ahk1221/SMLHelper/wiki/OLD-Adding-custom-tabs-to-crafters)
 ***
 ### Basic
 * [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-items)
