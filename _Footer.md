@@ -1,3 +1,10 @@
-If there is something missing or ambiguous, please [create an issue](https://github.com/ahk1221/SMLHelper/issues/new?title=[WIKI]%20&body=Page:) or contact us on the [Subnautica Modding Discord](https://discord.gg/DNXdeGA) using our tags.
-* Main wiki editor: `@AlexejheroYTB#1636`
-* Mod coders: `@AHK1221#9783`, `@PrimeSonic#0667`, `@DuckFat#0460`
+If there is something missing or ambiguous, please [create an issue](https://github.com/ahk1221/SMLHelper/issues/new?title=[WIKI]%20&body=Page:) or contact us on the **[Subnautica Modding Discord](https://discord.gg/DNXdeGA)** using our tags:
+* Wiki editors
+  * AHK1221: `@AHK1221#9783`
+  * AlexejheroYTB: `@AlexejheroYTB#1636`
+* Mod coders
+  * AHK1221: `@AHK1221#9783`
+  * PrimeSonic: `@PrimeSonic#0667`
+  * Vlad-00003: `@Vlad-00003#4401` (inactive)
+  * OSubMarin: `@DuckFat#0460` 
+  * AlexejheroYTB: `@AlexejheroYTB#1636`
