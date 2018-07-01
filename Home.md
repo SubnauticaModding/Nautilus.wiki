@@ -9,4 +9,4 @@ To view the old wiki, navigate to the `Old` header in the sidebar
 
 **Guides should be followed in the order they appear in the sidebar!**
 
-To get started, reference the file `SMLHelper.dll` located in `Subnautica/QMods/Modding Helper/SMLHelper.dll`
+To get started, reference the dll file `SMLHelper.dll` located in your Subnautica directory, under `QMods/Modding Helper/SMLHelper.dll`
