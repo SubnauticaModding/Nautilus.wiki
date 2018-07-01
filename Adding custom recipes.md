@@ -18,7 +18,7 @@ var techData = new TechData()
 ### Properties and fields
 `TechData` has one property and two fields, which we'll discuss in this guide.
 
-* `[int] craftAmount` is the number of items to result from this recipe. It can be anywhere from `Int32.MaxValue` (which is `2147483647`), all the way to `0`, making a recipe with no resulting items (You can use this in conjunction with `LinkedItems` to make multiple recipes for one item)
+* `[int] craftAmount` is the number of items to result from this recipe. It can be anywhere from `Int32.MaxValue` (which is `2147483647`), all the way to `0`, making a recipe with no resulting items (You can use this in conjunction with `LinkedItems` to make multiple recipes for one item. For that, look [here](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes#adding-multiple-recipes-to-an-item))
 
 Example: `craftAmount = 1`
 
@@ -39,7 +39,7 @@ Ingredients = new List<Ingredient>()
 where `WarpBattery` is:
 `TechTypeHandler.AddTechType("WarpBattery", "Warp Battery", "A battery that powers Warp Cannons.");`
 
-* `[List<TechType>] LinkedItems` is a `List` of `TechType` values. These items will be received alongside the resulting item, when the player crafts it. This is optional, and can be omitted. You can also use custom items
+* `[List<TechType>] LinkedItems` is a `List` of `TechType` values. These items will be received alongside the resulting item, when the player crafts it. This is optional, and can be omitted. You can also use custom items (You can use this in conjunction with `craftAmount` to make multiple recipes for one item. For that, look [here](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes#adding-multiple-recipes-to-an-item))
 
 ### Usage
 In the end, you should have something like this:
@@ -109,4 +109,6 @@ Then all you need to do is add it to the craft tree!
 CraftTreeHandler.AddCraftingNode(CraftTree.Type.Fabricator, techType, "Resources", "AdvancedMaterials");
 ```
 
-Congratulations! If everything went right, you should have it appear on your Fabricator!
+Congratulations! If everything went right, you should have it appear in your fabricator of choice!
+
+(By the way, there is already a Deconstruct Fire Extinguishers mod made by AlexejheroYTB. Check it out [here](https://www.nexusmods.com/subnautica/mods/103))

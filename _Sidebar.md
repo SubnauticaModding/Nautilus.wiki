@@ -10,5 +10,6 @@
 ### Basic
 * [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-items)
 * [Adding custom recipes](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes)
+* [Editing item equipment types](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-types)
 ***
 ### MORE COMING SOON
