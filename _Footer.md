@@ -6,5 +6,5 @@ If there is something missing or ambiguous, please [create an issue](https://git
   * AHK1221: `@AHK1221#9783`
   * PrimeSonic: `@PrimeSonic#0667`
   * Vlad-00003: `@Vlad-00003#4401` (inactive)
-  * OSubMarin: `@DuckFat#0460` 
   * AlexejheroYTB: `@AlexejheroYTB#1636`
+  * OSubMarin: `@DuckFat#0460` 
