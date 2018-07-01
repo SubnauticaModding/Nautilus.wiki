@@ -1,3 +1,6 @@
+# WARNING
+**THE DOCUMENTATION HERE IS OLD AND WILL NO LONGER BE VALID IN THE 2.0 VERSION OF SMLHELPER!**
+
 # How does the game handle items?
 The game has a built-in Enum: `TechType`. It contains nearly all of the objects in the game (excluding terrain, of course), such as items, or even creatures. The only problem is: you can't edit that Enum. You can, by using dnSpy, but then you would have no way of distributing the new DLL (as it is against the ToS). Luckily, SMLHelper has a handy-dandy class allowing you to easily add new items!
 

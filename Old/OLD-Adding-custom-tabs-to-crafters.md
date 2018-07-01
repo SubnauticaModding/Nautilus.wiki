@@ -1,3 +1,6 @@
+# WARNING
+**THE DOCUMENTATION HERE IS OLD AND WILL NO LONGER BE VALID IN THE 2.0 VERSION OF SMLHELPER!**
+
 You can use the normal tabs in the crafters for your custom craft-ables, but sometimes, you need to add in your own tabs... Luckily, SMLHelper allows you to do just that in just 2 lines of code!
 
 # How do I add my own tab to a crafter?

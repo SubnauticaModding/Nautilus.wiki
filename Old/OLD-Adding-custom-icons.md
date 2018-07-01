@@ -1,3 +1,6 @@
+# WARNING
+**THE DOCUMENTATION HERE IS OLD AND WILL NO LONGER BE VALID IN THE 2.0 VERSION OF SMLHELPER!**
+
 # How do I add custom icons for my custom item?
 Adding custom icons is easy, once you get the hang of it. To follow this tutorial, you need a working install of Unity. The process of adding custom icons is in 2 parts: the first part is making the Asset Bundle, and the second is adapting it to the game.
 
