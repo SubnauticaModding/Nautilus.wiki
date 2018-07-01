@@ -5,22 +5,22 @@
 public enum EquipmentType
 {
     None = 0, // Normal item
-    Hand = 1, // Can be equipped in the Hand slot
-    Head = 2, // Can be equipped in the Head slot
-    Body = 3, // Can be equipped in the Body slot
-    Gloves = 4, // Can be equipped in the Gloves slot
-    Foots = 5, // Can be equipped in the Feet slot
-    Tank = 6, // ?
-    Chip = 7, // ?
-    CyclopsModule = 8, // Can be equipped in the Cyclops as an upgrade module
-    VehicleModule = 9, // Can be equipped both in the Seamoth and in the Prawn Suit as an upgrade module
-    NuclearReactor = 10, // Can be used in a Nuclear Reactor
+    Hand = 1, // The item can be equipped in the Hand slot
+    Head = 2, // The item can be equipped in the Head slot
+    Body = 3, // The item can be equipped in the Body slot
+    Gloves = 4, // The item can be equipped in the Gloves slot
+    Foots = 5, // The item can be equipped in the Feet slot
+    Tank = 6, // The item can be equipped in the Oxygen Tank slot
+    Chip = 7, // The item can be equipped in the Chip slots
+    CyclopsModule = 8, // The item can be equipped in the Cyclops as an upgrade module
+    VehicleModule = 9, // The item can be equipped both in the Seamoth and in the Prawn Suit as an upgrade module
+    NuclearReactor = 10, // The item can be used in a Nuclear Reactor
     BatteryCharger = 11, // When batteries are thrown in it, they get charged (for buildables)
-    PowerCellCharger = 12, // When batteries are thrown in it, they get charged (for buildables)
-    SeamothModule = 13, // Can be equipped in the Seamoth as an upgrade module
-    ExosuitModule = 14, // Can be equipped in the Prawn Suit as an upgrade module
-    ExosuitArm = 15, // Can be equipped in the Prawn Suit as an arm
-    DecoySlot = 16 // ?
+    PowerCellCharger = 12, // When power cells are thrown in it, they get charged (for buildables)
+    SeamothModule = 13, // The item can be equipped in the Seamoth as an upgrade module
+    ExosuitModule = 14, // The item can be equipped in the Prawn Suit as an upgrade module
+    ExosuitArm = 15, // The item can be equipped in the Prawn Suit as an arm
+    DecoySlot = 16 // Possibly for the decoy tube thing in the cyclops (need actual name)
 }
 ```
 
