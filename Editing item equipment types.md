@@ -51,8 +51,12 @@ Using this knowledge, if we wanted to wear titanium on our head, we could do thi
 CraftDataHandler.EditEquipmentType(TechType.Titanium, TechType.Head);
 ```
 
+***
+
 Warning: It is dangerous to edit equipment types for items that already have one, because they _might_ break!
 
 Example: Don't edit the equipment type for the Radiation Helmet, because then you won't be able to wear it!
+
+***
 
 Congratulations! You have successfully made a titanium helmet! :P
