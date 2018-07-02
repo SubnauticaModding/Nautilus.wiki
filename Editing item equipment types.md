@@ -20,7 +20,7 @@ public enum EquipmentType
     SeamothModule = 13, // The item can be equipped in the Seamoth as an upgrade module
     ExosuitModule = 14, // The item can be equipped in the Prawn Suit as an upgrade module
     ExosuitArm = 15, // The item can be equipped in the Prawn Suit as an arm
-    DecoySlot = 16 // Possibly for the decoy tube thing in the cyclops (need actual name)
+    DecoySlot = 16 // (Need actual name) Possibly for the decoy tube thing in the cyclops
 }
 ```
 
