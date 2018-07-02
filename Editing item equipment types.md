@@ -48,7 +48,7 @@ Example: `EquipmentType.Head`
 Using this knowledge, if we wanted to wear titanium on our head, we could do this:
 
 ```csharp
-CraftDataHandler.EditEquipmentType(TechType.Titanium, TechType.Head);
+CraftDataHandler.EditEquipmentType(TechType.Titanium, EquipmentType.Head);
 ```
 
 ***
