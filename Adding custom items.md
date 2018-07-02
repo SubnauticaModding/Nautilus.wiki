@@ -9,9 +9,9 @@ To add your own items, you need to call `TechTypeHandler.AddTechType()`, a metho
 There are three overloads for this method
 
 ```csharp
-TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [bool] unlockAtStart = true)
-TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [Atlas.Sprite] sprite, [bool] unlockAtStart = true)
-TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [UnityEngine.Sprite] sprite, [bool] unlockAtStart = true)
+TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [bool] unlockAtStart = true);
+TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [Atlas.Sprite] sprite, [bool] unlockAtStart = true);
+TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [UnityEngine.Sprite] sprite, [bool] unlockAtStart = true);
 ```
 
 ### Parameters
