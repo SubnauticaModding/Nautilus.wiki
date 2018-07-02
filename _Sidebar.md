@@ -10,8 +10,9 @@
 ### Basic
 * [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-items)
 * [Adding custom recipes](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes)
-* [Editing item sizes](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-sizes)
-* [Editing item equipment types](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-types)
-* [Editing item quick slot types](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-quick-slot-types)
+* [Editing item size](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-size)
+* [Editing item crafting time](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-crafting-time)
+* [Editing item equipment type](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-type)
+* [Editing item quick slot type](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-quick-slot-type)
 ***
 ### MORE COMING SOON
