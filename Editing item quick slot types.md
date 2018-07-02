@@ -35,7 +35,7 @@ Example: `TechType.Titanium`
 Example: `QuickSlotType.Passive`
 
 ### Usage
-This will not work alone! You will need to use this in conjunction with [`EquipmentType`](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-types) and other stuff to make it work. For more info, look at [Adding custom upgrade modules (LINK MISSING)]()
+This will not work alone! You will need to use this in conjunction with [`EquipmentType`](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-types) and other stuff to make it work. For more info, look at [Adding custom upgrade modules (LINK MISSING)](#)
 
 ```csharp
 CraftDataHandler.EditQuickSlotType(TechType.Titanium, QuickSlotType.Passive);
