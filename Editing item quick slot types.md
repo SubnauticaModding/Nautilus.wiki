@@ -45,6 +45,6 @@ CraftDataHandler.EditQuickSlotType(TechType.Titanium, QuickSlotType.Passive);
 
 Warning: It is dangerous to edit quick slot types for items that already have one (upgrades), because they _might_ break!
 
-Example: Don't edit the equipment type for the Depth Module Mk2, because then it won't have any passive effects and it won't work!
+Example: Don't edit the equipment type for the Depth Module Mk2, because then it won't have any passive effects and it will not work!
 
 ***
