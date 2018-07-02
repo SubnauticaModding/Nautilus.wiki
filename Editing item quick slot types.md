@@ -10,7 +10,7 @@ public enum QuickSlotType
     Selectable = 3, // The item can be selected using the corresponding quick slot key, then activated by the use item key (usually one the mouse buttons)
     SelectableChargeable = 4, // ?
     Chargeable = 5, // ?
-    Toggleable = 6 // The item is there to activate and deactivate some effect (Currently isn't used by any item still in the game)
+    Toggleable = 6 // The item is there to activate and deactivate an effect (Currently isn't used by any item still in the game)
 }
 ```
 
