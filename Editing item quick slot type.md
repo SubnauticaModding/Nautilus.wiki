@@ -7,13 +7,13 @@ The examples depicted below will NOT work alone! You will need to use this in co
 ```csharp
 public enum QuickSlotType
 {
-    None = 0, // ?
-    Passive = 1, // The item doesn't have any user interaction on the quick slot bar
-    Instant = 2, // ?
-    Selectable = 3, // The item can be selected using the corresponding quick slot key, then activated by the use item key (usually one the mouse buttons)
-    SelectableChargeable = 4, // ?
-    Chargeable = 5, // ?
-    Toggleable = 6 // The item is there to activate and deactivate an effect (Currently isn't used by any item still in the game)
+    None, // ?
+    Passive, // The item doesn't have any user interaction on the quick slot bar
+    Instant, // ?
+    Selectable, // The item can be selected using the corresponding quick slot key, then activated by the use item key (usually one the mouse buttons)
+    SelectableChargeable, // ?
+    Chargeable, // ?
+    Toggleable // The item is there to activate and deactivate an effect (Currently isn't used by any item still in the game)
 }
 ```
 
