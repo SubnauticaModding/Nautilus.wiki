@@ -12,6 +12,7 @@
 * [Adding custom recipes](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes)
 * [Editing item size](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-size)
 * [Editing item crafting time](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-crafting-time)
+* [Editing item background color](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-background-color)
 * [Editing item equipment type](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-type)
 * [Editing item quick slot type](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-quick-slot-type)
 ***
