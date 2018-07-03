@@ -1,3 +1,4 @@
+## SMLHelper Wiki
 ### Introduction
 * [Home](https://github.com/ahk1221/SMLHelper/wiki/Home)
 ***
