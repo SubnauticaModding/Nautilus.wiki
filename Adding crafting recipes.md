@@ -18,7 +18,7 @@ var techData = new TechData()
 ### Properties and fields
 `TechData` has one property and two fields, which we'll discuss in this guide.
 
-* `[int] craftAmount` is the number of items to result from this recipe. It can be anywhere from `Int32.MaxValue` (which is `2147483647`), all the way to `0`, making a recipe with no resulting items (You can use this in conjunction with `LinkedItems` to make multiple recipes for one item. For that, look [here](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes#adding-multiple-recipes-to-an-item))
+* `[int] craftAmount` is the number of items to result from this recipe. It can be anywhere from `Int32.MaxValue` (which is `2147483647`), all the way to `0`, making a recipe with no resulting items (You can use this in conjunction with `LinkedItems` to make multiple recipes for one item. For that, look [here](./Adding-crafting-recipes#adding-multiple-recipes-to-an-item))
 
 Example: `craftAmount = 1`
 
@@ -39,7 +39,7 @@ Ingredients = new List<Ingredient>()
 where `WarpBattery` is:
 `TechTypeHandler.AddTechType("WarpBattery", "Warp Battery", "A battery that powers Warp Cannons.");`
 
-* `[List<TechType>] LinkedItems` is a `List` of `TechType` values. These items will be received alongside the resulting item, when the player crafts it. This is optional, and can be omitted. You can also use custom items (You can use this in conjunction with `craftAmount` to make multiple recipes for one item. For that, look [here](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes#adding-multiple-recipes-to-an-item))
+* `[List<TechType>] LinkedItems` is a `List` of `TechType` values. These items will be received alongside the resulting item, when the player crafts it. This is optional, and can be omitted. You can also use custom items (You can use this in conjunction with `craftAmount` to make multiple recipes for one item. For that, look [here](./Adding-crafting-recipes#adding-multiple-recipes-to-an-item))
 
 ### Usage
 In the end, you should have something like this:
@@ -73,7 +73,7 @@ CraftTreeHandler.AddCraftingNode(CraftTree.Type.Fabricator, techType, "Personal"
 #### Adding multiple recipes to an item
 Subnautica doesn't support multiple recipes for a single item, but there is an easy way to work around this. In the following example, I will show you how to add another recipe for Titanium, by turning one Fire Extinguisher into two Titanium. (Titanium already has a recipe from Scrap Metal)
 
-First of all, you need to add a new item, as described in [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-items) guide. The `displayName` and `tooltip` parameters are the ones that will show when hovering over the recipe
+First of all, you need to add a new item, as described in [Adding custom items](./Adding-items) guide. The `displayName` and `tooltip` parameters are the ones that will show when hovering over the recipe
 
 ```csharp
 var techType = TechTypeHandler.AddTechType("DeconstructFireExtinguisherDUMMY", "Deconstruct Fire Extinguisher", "Turn one fire extinguisher into two titanium");

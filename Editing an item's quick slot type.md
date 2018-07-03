@@ -1,5 +1,5 @@
 ## Disclaimer
-The examples depicted below will NOT work alone! You will need to use this in conjunction with [Editing item equipment types](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-types) and other stuff to make it work. For info on how this can be used, look at [Adding custom upgrade modules (LINK MISSING)](#)
+The examples depicted below will NOT work alone! You will need to use this in conjunction with [Editing item equipment types](./Editing-an-item's-equipment-type) and other stuff to make it work. <!--For info on how this can be used, look at [Adding custom upgrade modules (LINK MISSING)](#)-->
 
 ## What are quick slot types?
 `QuickSlotType` is an enum that describes how an upgrade behaves in the quick slot bar. This only works with upgrades or items that have an `EquipmentType` equal to `CyclopsModule`, `VehicleModule`, `SeamothModule`, `ExosuitModule` and `ExosuitArm`. The possible values for this enum are listed below.
