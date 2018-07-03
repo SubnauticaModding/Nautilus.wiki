@@ -8,12 +8,12 @@
 * [Adding custom tabs to crafters](https://github.com/ahk1221/SMLHelper/wiki/OLD-Adding-custom-tabs-to-crafters)
 ***
 ### Basic
-* [Adding custom items](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-items)
-* [Adding custom recipes](https://github.com/ahk1221/SMLHelper/wiki/Adding-custom-recipes)
-* [Editing item size](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-size)
-* [Editing item crafting time](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-crafting-time)
-* [Editing item background color](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-background-color)
-* [Editing item equipment type](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-equipment-type)
-* [Editing item quick slot type](https://github.com/ahk1221/SMLHelper/wiki/Editing-item-quick-slot-type)
+* [Adding items](https://github.com/ahk1221/SMLHelper/wiki/Adding-items)
+* [Adding crafting recipes](https://github.com/ahk1221/SMLHelper/wiki/Adding-crafting-recipes)
+* [Editing an item's size](https://github.com/ahk1221/SMLHelper/wiki/Editing-an-item's-size)
+* [Editing an item's crafting time](https://github.com/ahk1221/SMLHelper/wiki/Editing-an-item's-crafting-time)
+* [Editing an item's background color](https://github.com/ahk1221/SMLHelper/wiki/Editing-an-item's-background-color)
+* [Editing an item's equipment type](https://github.com/ahk1221/SMLHelper/wiki/Editing-an-item's-equipment-type)
+* [Editing an item's quick slot type](https://github.com/ahk1221/SMLHelper/wiki/Editing-an-item's-quick-slot-type)
 ***
 ### MORE COMING SOON
