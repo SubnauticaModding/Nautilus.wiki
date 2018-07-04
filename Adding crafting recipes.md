@@ -1,3 +1,8 @@
+<!--
+@ ID: AddRecipes
+@ Category: Basic
+-->
+
 ## How does the game handle crafting?
 The game does not handle all of the crafting in a single class. In fact, there are multiple classes that work together to support the game's crafting system. For e.g., the `CraftData` class does all of the ingredient-handling (among other things), and the `CraftTree` class handles where they will be displayed, i.e. either in the Fabricator, the Workbench, etc, as well as defining their categories. These are also hard-coded, like `TechType`s, so editing them just by accessing their class is not possible. However, SMLHelper does have 2 classes that do exactly this: `CraftDataHandler` and `CraftTreePatcher`.
 

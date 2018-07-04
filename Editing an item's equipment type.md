@@ -1,3 +1,8 @@
+<!--
+@ ID: EditEquipmentType
+@ Category: Basic
+-->
+
 ## What are equipment types?
 `EquipmentType` is an enum that handles special items. The possible values for this enum are listed below.
 

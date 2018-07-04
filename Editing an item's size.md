@@ -1,3 +1,8 @@
+<!--
+@ ID: EditSize
+@ Category: Basic
+-->
+
 ## How can I edit an item's size?
 To edit an item's size, you need to call `CraftDataHandler.EditItemSize()`, a method sitting in the `SMLHelper.V2.Handlers` namespace
 

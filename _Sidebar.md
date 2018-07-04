@@ -1,3 +1,8 @@
+<!--
+@ ID: Sidebar
+@ Category: Hidden
+-->
+
 ## SMLHelper Wiki
 ### Introduction
 * [Home](./Home)

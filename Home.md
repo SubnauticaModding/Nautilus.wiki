@@ -1,3 +1,8 @@
+<!--
+@ ID: Home
+@ Category: Introduction
+-->
+
 ## This wiki is currently getting prepared for the `2.0` update!
 To view the old wiki, navigate to the `1.7` header in the sidebar
 

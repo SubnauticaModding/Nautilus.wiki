@@ -1,3 +1,8 @@
+<!--
+@ ID: EditCraftingTime
+@ Category: Basic
+-->
+
 ## How can I edit an item's crafting time?
 To edit an item's crafting time, you need to call `CraftDataHandler.EditCraftingTime()`, a method sitting in the `SMLHelper.V2.Handlers` namespace
 

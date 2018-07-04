@@ -1,3 +1,8 @@
+<!--
+@ ID: AddItems
+@ Category: Basic
+-->
+
 ## How does the game handle items?
 The game has a built-in enum called `TechType`. It contains nearly all of the objects in the game (excluding terrain, of course), such as items, or even creatures. SMLHelper has a handy class allowing you to easily add new items!
 

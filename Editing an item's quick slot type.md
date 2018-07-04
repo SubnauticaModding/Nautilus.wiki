@@ -1,3 +1,8 @@
+<!--
+@ ID: EditQuickSlotType
+@ Category: Basic
+-->
+
 ## Disclaimer
 The examples depicted below will NOT work alone! You will need to use this in conjunction with [Editing item equipment types](./Editing-an-item's-equipment-type) and other stuff to make it work. <!--For info on how this can be used, look at [Adding custom upgrade modules (LINK MISSING)](#)-->
 

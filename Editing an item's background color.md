@@ -1,3 +1,8 @@
+<!--
+@ ID: EditBackgroundColor
+@ Category: Basic
+-->
+
 ## How does the game handle background colors?
 The game has a built-in enum called `BackgroundType`, which sits in the `CraftData` class. The possible values for this enum are listed below.
 
