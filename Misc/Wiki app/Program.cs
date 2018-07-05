@@ -33,14 +33,24 @@ namespace SMLHelperWikiApp
                 };
                 foreach (WikiPage page in wikiPages)
                 {
-                    string[] lines = File.ReadAllLines(page.FilePath);
-                    foreach (string line in lines)
+                    List<string> lines = File.ReadAllLines(page.BaseFilePath).ToList();
+                    List<string> newLines = lines;
+                    var anons = lines.Select((value, i) => new { i, value });
+                    foreach (var anon in anons)
                     {
+                        string line = anon.value;
+                        int outerIndex = anon.i;
                         if (line.Contains("<!--LINK:"))
                         {
                             string subLine = line;
-                            for (int i = 1; subLine.Contains("<!--LINK:"); i++)
+                            for (int i = 1; true; i++)
                             {
+                                if (subLine == null)
+                                    break;
+                                if (subLine == "")
+                                    break;
+                                if (!subLine.Contains($"<!--LINK:{i}"))
+                                    break;
                                 string requiredID = subLine.Between($"<!--LINK:{i}:", $"::{i}-->");
                                 string link = subLine.Between($"::{i}-->", $"<!--ENDLINK:{i}-->");
                                 string replaceID = link.Between("(./", ")");
@@ -52,20 +62,26 @@ namespace SMLHelperWikiApp
                                         if (_page.ID == requiredID)
                                         {
                                             line.Replace(replaceID, _page.LinkPath);
-                                            Console.WriteLine($"File: {page.FileName} requested link to ID: {requiredID} and found page: {_page.FileName}");
-                                            break;
+                                            Console.WriteLine($"[INFO] File \"{page.FileName}\" requested link to ID \"{requiredID}\" and found page: \"{_page.FileName}\"");
+                                            goto done;
                                         }
-                                        line.Replace(replaceID, "#");
-                                        if (!replaceName.Contains($"{{LINK MISSING TO ID: {requiredID.ToUpper()}}}"))
-                                            line.Replace(replaceName, replaceName + $"{{LINK MISSING TO ID: {requiredID.ToUpper()}}}");
-                                        Console.WriteLine($"File: {page.FileName} requested link to ID: {requiredID} and did not find a page");
                                     }
+                                    line.Replace(replaceID, "#");
+                                    if (!replaceName.Contains($"{{LINK MISSING TO ID: {requiredID.ToUpper()}}}"))
+                                        line.Replace(replaceName, replaceName + $"(LINK MISSING TO ID: {requiredID.ToUpper()})");
+                                    Console.WriteLine($"[WARNING] File \"{page.FileName}\" requested link to ID: \"{requiredID}\" but did not find a page");
+                                    done:;
                                 }
+                                continue;
+                                subLine = subLine.After($"<!--ENDLINK:{i}-->");
+                                newLines[outerIndex] = line;
                                 i++;
                             }
                         }
                     }
+                    File.WriteAllLines(page.BaseFilePath, newLines.ToArray());
                 }
+                Console.ReadKey();
             }
             catch (Exception e)
             {
@@ -76,13 +92,14 @@ namespace SMLHelperWikiApp
         }
     }
 
-    public class WikiPage : IWikiPage, IFile
+    public class WikiPage
     {
         public static Dictionary<string, string> ids = new Dictionary<string, string>();
 
         public string FileName { get; private set; }
-        public string FileNameWithExtenion { get; private set; }
-        public string FilePath { get; private set; }
+        public string ParsedFilePath { get; private set; }
+        public string ParsedFilePathWithExtension { get; private set; }
+        public string BaseFilePath { get; private set; }
         public string FileExtension { get; } = ".md";
 
         public string LinkPath { get; private set; }
@@ -93,11 +110,12 @@ namespace SMLHelperWikiApp
         {
             try
             {
-                FilePath = path;
-                FileNameWithExtenion = path.Substring(Program.folderPath.Length + 1);
-                int index = FileNameWithExtenion.LastIndexOf(".");
-                FileName = FileNameWithExtenion.Substring(0, index);
-                LinkPath = FileName.Replace(' ', '-');
+                BaseFilePath = path;
+                ParsedFilePathWithExtension = path.Substring(Program.folderPath.Length + 1);
+                int index = ParsedFilePathWithExtension.LastIndexOf(".");
+                ParsedFilePath = ParsedFilePathWithExtension.Substring(0, index);
+                LinkPath = ParsedFilePath.Replace(' ', '-');
+                FileName = ParsedFilePath.After(@"\") ?? ParsedFilePath;
 
                 string[] rawLines = File.ReadAllLines(path);
                 string[] parsedLines = rawLines.Where(line => line.Trim().StartsWith("@")).ToArray();
@@ -127,20 +145,6 @@ namespace SMLHelperWikiApp
             }
         }
     }
-
-    public interface IFile
-    {
-        string FileName { get; }
-        string FileNameWithExtenion { get; }
-        string FilePath { get; }
-        string FileExtension { get; }
-    }
-
-    public interface IWikiPage
-    {
-        string ID { get; }
-        string LinkPath { get; }
-    }
 }
 
 namespace SMLHelperWikiApp.Extensions
@@ -155,6 +159,7 @@ namespace SMLHelperWikiApp.Extensions
         {
             try
             {
+                //Console.WriteLine($"Trying to get value between {a} and {b} from {value}");
                 int posA = value.IndexOf(a);
                 int posB = value.LastIndexOf(b);
                 if (posA == -1)
@@ -176,6 +181,7 @@ namespace SMLHelperWikiApp.Extensions
             {
                 Console.WriteLine(e.Message);
                 Console.WriteLine(e.StackTrace);
+                Console.ReadKey();
                 return null;
             }
         }
@@ -198,17 +204,26 @@ namespace SMLHelperWikiApp.Extensions
         /// </summary>
         public static string After(this string value, string a)
         {
-            int posA = value.LastIndexOf(a);
-            if (posA == -1)
+            try
             {
+                int posA = value.LastIndexOf(a);
+                if (posA == -1)
+                {
+                    return null;
+                }
+                int adjustedPosA = posA + a.Length;
+                if (adjustedPosA >= value.Length)
+                {
+                    return null;
+                }
+                return value.Substring(adjustedPosA);
+            }
+            catch (Exception e)
+            {
+                Console.WriteLine(e.Message);
+                Console.WriteLine(e.StackTrace);
                 return null;
             }
-            int adjustedPosA = posA + a.Length;
-            if (adjustedPosA >= value.Length)
-            {
-                return null;
-            }
-            return value.Substring(adjustedPosA);
         }
     }
 }

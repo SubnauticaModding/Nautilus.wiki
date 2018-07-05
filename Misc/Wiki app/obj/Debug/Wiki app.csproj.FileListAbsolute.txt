@@ -1,7 +1,6 @@
 D:\Subnautica Mods\SMLHelper.wiki\Misc\Wiki app\bin\Debug\Wiki app.exe.config
 D:\Subnautica Mods\SMLHelper.wiki\Misc\Wiki app\bin\Debug\Wiki app.exe
 D:\Subnautica Mods\SMLHelper.wiki\Misc\Wiki app\bin\Debug\Wiki app.pdb
-D:\Subnautica Mods\SMLHelper.wiki\Misc\Wiki app\obj\Debug\Wiki app.csprojResolveAssemblyReference.cache
 D:\Subnautica Mods\SMLHelper.wiki\Misc\Wiki app\obj\Debug\Wiki app.csproj.CoreCompileInputs.cache
 D:\Subnautica Mods\SMLHelper.wiki\Misc\Wiki app\obj\Debug\Wiki app.exe
 D:\Subnautica Mods\SMLHelper.wiki\Misc\Wiki app\obj\Debug\Wiki app.pdb
