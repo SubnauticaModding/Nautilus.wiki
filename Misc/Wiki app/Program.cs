@@ -62,7 +62,8 @@ namespace SMLHelperWikiApp
                                         if (_page.ID == requiredID)
                                         {
                                             line.Replace(replaceID, _page.LinkPath);
-                                            Console.WriteLine($"[INFO] File \"{page.FileName}\" requested link to ID \"{requiredID}\" and found page: \"{_page.FileName}\"");
+                                            Console.WriteLine($"[INFO] File \"{page.FileName}\" requested link to ID \"{requiredID}\" and found page: \"{_page.LinkPath}\"");
+                                            Console.WriteLine($"[DEBUG] Trying to replace required id {requiredID} with link {_page.LinkPath}");
                                             goto done;
                                         }
                                     }
@@ -74,9 +75,16 @@ namespace SMLHelperWikiApp
                                 }
                                 subLine = subLine.After($"<!--ENDLINK:{i}-->");
                                 newLines[outerIndex] = line;
+                                //Console.WriteLine($"[DEBUG] Turned {anon.value} to {line}");
                             }
                         }
                     }
+                    /*string str = "";
+                    foreach (var item in newLines)
+                    {
+                        str = str + item + ",";
+                    }
+                    Console.WriteLine($"Trying to write {str} to file {page.BaseFilePath}");*/
                     File.WriteAllLines(page.BaseFilePath, newLines);
                 }
                 Console.ReadKey();
