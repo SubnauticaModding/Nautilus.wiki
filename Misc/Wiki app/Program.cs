@@ -33,8 +33,8 @@ namespace SMLHelperWikiApp
                 };
                 foreach (WikiPage page in wikiPages)
                 {
-                    List<string> lines = File.ReadAllLines(page.BaseFilePath).ToList();
-                    List<string> newLines = lines;
+                    string[] lines = File.ReadAllLines(page.BaseFilePath);
+                    string[] newLines = lines;
                     var anons = lines.Select((value, i) => new { i, value });
                     foreach (var anon in anons)
                     {
@@ -72,14 +72,12 @@ namespace SMLHelperWikiApp
                                     Console.WriteLine($"[WARNING] File \"{page.FileName}\" requested link to ID: \"{requiredID}\" but did not find a page");
                                     done:;
                                 }
-                                continue;
                                 subLine = subLine.After($"<!--ENDLINK:{i}-->");
                                 newLines[outerIndex] = line;
-                                i++;
                             }
                         }
                     }
-                    File.WriteAllLines(page.BaseFilePath, newLines.ToArray());
+                    File.WriteAllLines(page.BaseFilePath, newLines);
                 }
                 Console.ReadKey();
             }
