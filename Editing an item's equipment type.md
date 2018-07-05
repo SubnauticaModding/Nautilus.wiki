@@ -1,6 +1,5 @@
 <!--
 @ ID: EditEquipmentType
-@ Category: Basic
 -->
 
 ## What are equipment types?
@@ -30,13 +29,13 @@ public enum EquipmentType
 ```
 
 ## How can edit an item's equipment type?
-To edit an item's equipment type, you need to call the `CraftDataHandler.EditEquipmentType()` method sitting in the `SMLHelper.V2.Handlers` namespace
+To edit an item's equipment type, you need to call the `CraftDataHandler.SetEquipmentType()` method sitting in the `SMLHelper.V2.Handlers` namespace
 
 ### Overloads
 There is only one overload for this method:
 
 ```csharp
-CraftDataHandler.EditEquipmentType([TechType] techType, [EquipmentType] equipmentType);
+CraftDataHandler.SetEquipmentType([TechType] techType, [EquipmentType] equipmentType);
 ```
 
 ### Parameters
@@ -53,7 +52,7 @@ Example: `EquipmentType.Head`
 Using this knowledge, if we wanted to wear titanium on our head, we could do this:
 
 ```csharp
-CraftDataHandler.EditEquipmentType(TechType.Titanium, EquipmentType.Head);
+CraftDataHandler.SetEquipmentType(TechType.Titanium, EquipmentType.Head);
 ```
 
 ***

@@ -1,6 +1,5 @@
 <!--
 @ ID: AddRecipes
-@ Category: Basic
 -->
 
 ## How does the game handle crafting?
@@ -23,7 +22,7 @@ var techData = new TechData()
 ### Properties and fields
 `TechData` has one property and two fields, which we'll discuss in this guide.
 
-* `[int] craftAmount` is the number of items to result from this recipe. It can be anywhere from `Int32.MaxValue` (which is `2147483647`), all the way to `0`, making a recipe with no resulting items (You can use this in conjunction with `LinkedItems` to make multiple recipes for one item. For that, look [here](./Adding-crafting-recipes#adding-multiple-recipes-to-an-item))
+* `[int] craftAmount` is the number of items to result from this recipe. It can be anywhere from `Int32.MaxValue` (which is `2147483647`), all the way to `0`, making a recipe with no resulting items (You can use this in conjunction with `LinkedItems` to make multiple recipes for one item. For that, look in this guide: [here](#adding-multiple-recipes-to-an-item))
 
 Example: `craftAmount = 1`
 
@@ -44,7 +43,7 @@ Ingredients = new List<Ingredient>()
 where `WarpBattery` is:
 `TechTypeHandler.AddTechType("WarpBattery", "Warp Battery", "A battery that powers Warp Cannons.");`
 
-* `[List<TechType>] LinkedItems` is a `List` of `TechType` values. These items will be received alongside the resulting item, when the player crafts it. This is optional, and can be omitted. You can also use custom items (You can use this in conjunction with `craftAmount` to make multiple recipes for one item. For that, look [here](./Adding-crafting-recipes#adding-multiple-recipes-to-an-item))
+* `[List<TechType>] LinkedItems` is a `List` of `TechType` values. These items will be received alongside the resulting item, when the player crafts it. This is optional, and can be omitted. You can also use custom items (You can use this in conjunction with `craftAmount` to make multiple recipes for one item. For that, look [here](#adding-multiple-recipes-to-an-item))
 
 ### Usage
 In the end, you should have something like this:
@@ -66,7 +65,7 @@ var techData = new TechData()
 Then, you need to link the `TechData` to the `TechType` you want to be the resulting item (this must be an item that does not have a recipe already)
 
 ```csharp
-CraftDataHandler.AddTechData(techType, techData);
+CraftDataHandler.SetTechData(techType, techData);
 ```
 
 Then all you need to do is add it to the craft tree. There are multiple ways of doing this, but this is the easiest one:
@@ -78,7 +77,7 @@ CraftTreeHandler.AddCraftingNode(CraftTree.Type.Fabricator, techType, "Personal"
 #### Adding multiple recipes to an item
 Subnautica doesn't support multiple recipes for a single item, but there is an easy way to work around this. In the following example, I will show you how to add another recipe for Titanium, by turning one Fire Extinguisher into two Titanium. (Titanium already has a recipe from Scrap Metal)
 
-First of all, you need to add a new item, as described in [Adding custom items](./Adding-items) guide. The `displayName` and `tooltip` parameters are the ones that will show when hovering over the recipe
+First of all, you need to add a new item, as described in <!--LINK:1:AddItems::1-->[Adding custom items](./Adding-items)<!--ENDLINK:1--> guide. The `displayName` and `tooltip` parameters are the ones that will show when hovering over the recipe
 
 ```csharp
 var techType = TechTypeHandler.AddTechType("DeconstructFireExtinguisherDUMMY", "Deconstruct Fire Extinguisher", "Turn one fire extinguisher into two titanium");
@@ -105,7 +104,7 @@ var techData = new TechData()
 Then, you need to link the `TechData` to the `TechType` you just created
 
 ```csharp
-CraftDataHandler.AddTechData(techType, techData);
+CraftDataHandler.SetTechData(techType, techData);
 ```
 
 Then all you need to do is add it to the craft tree!

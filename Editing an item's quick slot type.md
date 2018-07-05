@@ -1,10 +1,9 @@
 <!--
 @ ID: EditQuickSlotType
-@ Category: Basic
 -->
 
 ## Disclaimer
-The examples depicted below will NOT work alone! You will need to use this in conjunction with [Editing item equipment types](./Editing-an-item's-equipment-type) and other stuff to make it work. <!--For info on how this can be used, look at [Adding custom upgrade modules (LINK MISSING)](#)-->
+The examples depicted below will NOT work alone! You will need to use this in conjunction with <!--LINK:1:EditEquipmentType::1-->[Editing item equipment types](./Editing-an-item's-equipment-type)<!--ENDLINK:1--> and other stuff to make it work. For info on how this can be used, look at <!--LINK:2:AddUpgrades::2-->[Adding custom upgrade modules](./404)<!--ENDLINK:2-->
 
 ## What are quick slot types?
 `QuickSlotType` is an enum that describes how an upgrade behaves in the quick slot bar. This only works with upgrades or items that have an `EquipmentType` equal to `CyclopsModule`, `VehicleModule`, `SeamothModule`, `ExosuitModule` and `ExosuitArm`. The possible values for this enum are listed below.
@@ -23,13 +22,13 @@ public enum QuickSlotType
 ```
 
 ## How can edit an item's quick slot type?
-To edit an item's quick slot type, you need to call the `CraftDataHandler.EditQuickSlotType()` method sitting in the `SMLHelper.V2.Handlers` namespace
+To edit an item's quick slot type, you need to call the `CraftDataHandler.SetQuickSlotType()` method sitting in the `SMLHelper.V2.Handlers` namespace
 
 ### Overloads
 There is only one overload for this method:
 
 ```csharp
-CraftDataHandler.EditQuickSlotType([TechType] techType, [QuickSlotType] quickSlotType);
+CraftDataHandler.SetQuickSlotType([TechType] techType, [QuickSlotType] quickSlotType);
 ```
 
 ### Parameters
@@ -44,7 +43,7 @@ Example: `QuickSlotType.Passive`
 
 ### Usage
 ```csharp
-CraftDataHandler.EditQuickSlotType(TechType.Titanium, QuickSlotType.Passive);
+CraftDataHandler.SetQuickSlotType(TechType.Titanium, QuickSlotType.Passive);
 ```
 
 ***

@@ -2,8 +2,9 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using SMLHelperWikiApp.Extensions;
 
-namespace Wiki_app
+namespace SMLHelperWikiApp
 {
     public static class Program
     {
@@ -11,50 +12,60 @@ namespace Wiki_app
 
         public const string folderPath = @"D:\Subnautica Mods\SMLHelper.wiki";
         public const string categoriesPath = @"\categories.smlwiki";
-        public const string sidebarPath = @"\_Sidebar.md";
+        public const string oldPath = @"\Misc\Old pages (1.7)";
 
         public static void Main(string[] args)
         {
             try
             {
+                Console.WriteLine("App started");
                 wikiPages.Clear();
-                string[] files = Directory.GetFiles(folderPath);
-                files = files.Where(file => file.EndsWith(".md")).ToArray();
+                List<string> files = Directory.GetFiles(folderPath).ToList();
+                files = files.Where(file => file.EndsWith(".md")).ToList();
+                List<string> oldFiles = Directory.GetFiles(folderPath + oldPath).ToList();
+                oldFiles = oldFiles.Where(file => file.EndsWith(".md")).ToList();
+                files.AddRange(oldFiles);
                 foreach (string file in files)
                 {
-                    Console.WriteLine("Adding wiki page: " + file);
                     WikiPage wikiPage = new WikiPage(file);
+                    Console.WriteLine($"Adding wiki page: {wikiPage.FileName} at ID: {wikiPage.ID}");
                     wikiPages.Add(wikiPage);
-                }
-                List<string> sidebarLines = new List<string>
-                {
-                    "<!--",
-                    "@ ID: Sidebar",
-                    "@ Category: Hidden",
-                    "-->",
-                    "",
-                    "## SMLHelper Wiki"
                 };
-                Console.WriteLine("Sorting categories...");
-                WikiPage.categories.Sort((a, b) => a.Item2.CompareTo(b.Item2));
-                List<WikiPage> pages = new List<WikiPage>();
-                Console.WriteLine("PASS");
-                bool firstpass = true;
-                foreach ((string, int) category in WikiPage.categories)
+                foreach (WikiPage page in wikiPages)
                 {
-                    if (!firstpass)
-                        sidebarLines.Add("***");
-                    firstpass = false;
-                    if (category.Item2 == -1) continue;
-                    sidebarLines.Add("### " + category.Item1);
-                    if (WikiPage.categoryPages.TryGetValue(category.Item1, out pages))
-                        foreach (WikiPage page in pages)
-                            sidebarLines.Add($"* [{page.Name}](./{page.LinkPath})");
-                    else
-                        Console.WriteLine("Couldn't get pages");
+                    string[] lines = File.ReadAllLines(page.FilePath);
+                    foreach (string line in lines)
+                    {
+                        if (line.Contains("<!--LINK:"))
+                        {
+                            string subLine = line;
+                            for (int i = 1; subLine.Contains("<!--LINK:"); i++)
+                            {
+                                string requiredID = subLine.Between($"<!--LINK:{i}:", $"::{i}-->");
+                                string link = subLine.Between($"::{i}-->", $"<!--ENDLINK:{i}-->");
+                                string replaceID = link.Between("(./", ")");
+                                string replaceName = link.Between("[", "]");
+                                if (requiredID != null)
+                                {
+                                    foreach (WikiPage _page in wikiPages)
+                                    {
+                                        if (_page.ID == requiredID)
+                                        {
+                                            line.Replace(replaceID, _page.LinkPath);
+                                            Console.WriteLine($"File: {page.FileName} requested link to ID: {requiredID} and found page: {_page.FileName}");
+                                            break;
+                                        }
+                                        line.Replace(replaceID, "#");
+                                        if (!replaceName.Contains($"{{LINK MISSING TO ID: {requiredID.ToUpper()}}}"))
+                                            line.Replace(replaceName, replaceName + $"{{LINK MISSING TO ID: {requiredID.ToUpper()}}}");
+                                        Console.WriteLine($"File: {page.FileName} requested link to ID: {requiredID} and did not find a page");
+                                    }
+                                }
+                                i++;
+                            }
+                        }
+                    }
                 }
-                File.WriteAllLines(folderPath + sidebarPath, sidebarLines);
-                Console.ReadKey();
             }
             catch (Exception e)
             {
@@ -63,63 +74,30 @@ namespace Wiki_app
                 Console.ReadKey();
             }
         }
-
-        public static int GetPriority(this string category)
-        {
-            try
-            {
-                string[] categoryLines = File.ReadAllLines(folderPath + categoriesPath);
-                foreach (string line in categoryLines)
-                {
-                    line.Trim().Trim('@').Trim();
-                    if (line.StartsWith(category))
-                    {
-                        string[] splits = line.Split(new char[] { ':' }, 2);
-                        if (!int.TryParse(splits[1], out int priority))
-                        {
-                            Console.WriteLine($"[ERROR] CATEGORY PRIORITY NOT SET CORRECTLY FOR: \"{category}\"");
-                        }
-                        else
-                        {
-                            return priority;
-                        }
-                    }
-                }
-                return -1;
-            }
-            catch(Exception e)
-            {
-                Console.WriteLine(e.Message);
-                Console.WriteLine(e.StackTrace);
-                Console.ReadKey();
-                return int.MinValue;
-            }
-        }
     }
 
-    public class WikiPage
+    public class WikiPage : IWikiPage, IFile
     {
-        public static List<(string, int)> categories = new List<(string, int)>();
-        public static Dictionary<string, List<WikiPage>> categoryPages = new Dictionary<string, List<WikiPage>>();
         public static Dictionary<string, string> ids = new Dictionary<string, string>();
 
-        public string Name;
-        public string FullName;
-        public string Path;
-        public string LinkPath;
+        public string FileName { get; private set; }
+        public string FileNameWithExtenion { get; private set; }
+        public string FilePath { get; private set; }
+        public string FileExtension { get; } = ".md";
 
-        public string ID;
-        public string Category;
+        public string LinkPath { get; private set; }
+        public string ID { get; private set; }
+
 
         public WikiPage(string path)
         {
             try
             {
-                Path = path;
-                FullName = path.Substring(Program.folderPath.Length + 1);
-                int index = FullName.LastIndexOf(".");
-                Name = FullName.Substring(0, index);
-                LinkPath = Name.Replace(' ', '-');
+                FilePath = path;
+                FileNameWithExtenion = path.Substring(Program.folderPath.Length + 1);
+                int index = FileNameWithExtenion.LastIndexOf(".");
+                FileName = FileNameWithExtenion.Substring(0, index);
+                LinkPath = FileName.Replace(' ', '-');
 
                 string[] rawLines = File.ReadAllLines(path);
                 string[] parsedLines = rawLines.Where(line => line.Trim().StartsWith("@")).ToArray();
@@ -130,20 +108,8 @@ namespace Wiki_app
                     string[] splits = line.Split(new char[] { ':' }, 2);
                     dataLines.Add(splits[0].Trim(), splits[1].Trim());
                 }
-                dataLines.TryGetValue("ID", out ID);
-                dataLines.TryGetValue("Category", out Category);
-
-                int priority = Category.GetPriority();
-                if (!categories.Contains((Category, priority)))
-                {
-                    Console.WriteLine($"[WARNING] CATEGORY PRIORITY NOT DEFINED FOR: \"{Category}\"");
-                    string[] lines = File.ReadAllLines(Program.folderPath + Program.categoriesPath);
-                    List<string> linesList = lines.ToList();
-                    linesList.Add($"{Category}: -1");
-                    lines = linesList.ToArray();
-                    File.WriteAllLines(Program.folderPath + Program.categoriesPath, lines);
-                    categories.Add((Category, priority));
-                }
+                dataLines.TryGetValue("ID", out string id);
+                ID = id;
                 if (ids.TryGetValue(ID, out string y))
                 {
                     Console.WriteLine($"[ERROR] ID IS USED MULTIPLE TIMES: \"{ID}\"");
@@ -152,16 +118,6 @@ namespace Wiki_app
                 {
                     ids.Add(ID, LinkPath);
                 }
-                if (categoryPages.TryGetValue(Category, out List<WikiPage> pages))
-                {
-                    pages.Add(this);
-                    categoryPages.Remove(Category);
-                    categoryPages.Add(Category, pages);
-                }
-                else
-                {
-                    categoryPages.Add(Category, new List<WikiPage>() { this });
-                }
             }
             catch (Exception e)
             {
@@ -169,6 +125,90 @@ namespace Wiki_app
                 Console.WriteLine(e.StackTrace);
                 Console.ReadKey();
             }
+        }
+    }
+
+    public interface IFile
+    {
+        string FileName { get; }
+        string FileNameWithExtenion { get; }
+        string FilePath { get; }
+        string FileExtension { get; }
+    }
+
+    public interface IWikiPage
+    {
+        string ID { get; }
+        string LinkPath { get; }
+    }
+}
+
+namespace SMLHelperWikiApp.Extensions
+{
+    // Code from https://www.dotnetperls.com/between-before-after
+    static class SubstringExtensions
+    {
+        /// <summary>
+        /// Get string value between [first] a and [last] b.
+        /// </summary>
+        public static string Between(this string value, string a, string b)
+        {
+            try
+            {
+                int posA = value.IndexOf(a);
+                int posB = value.LastIndexOf(b);
+                if (posA == -1)
+                {
+                    return null;
+                }
+                if (posB == -1)
+                {
+                    return null;
+                }
+                int adjustedPosA = posA + a.Length;
+                if (adjustedPosA >= posB)
+                {
+                    return null;
+                }
+                return value.Substring(adjustedPosA, posB - adjustedPosA);
+            }
+            catch (Exception e)
+            {
+                Console.WriteLine(e.Message);
+                Console.WriteLine(e.StackTrace);
+                return null;
+            }
+        }
+
+        /// <summary>
+        /// Get string value before [first] a.
+        /// </summary>
+        public static string Before(this string value, string a)
+        {
+            int posA = value.IndexOf(a);
+            if (posA == -1)
+            {
+                return null;
+            }
+            return value.Substring(0, posA);
+        }
+
+        /// <summary>
+        /// Get string value after [last] a.
+        /// </summary>
+        public static string After(this string value, string a)
+        {
+            int posA = value.LastIndexOf(a);
+            if (posA == -1)
+            {
+                return null;
+            }
+            int adjustedPosA = posA + a.Length;
+            if (adjustedPosA >= value.Length)
+            {
+                return null;
+            }
+            return value.Substring(adjustedPosA);
         }
     }
 }

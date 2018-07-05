@@ -1,18 +1,17 @@
 <!--
 @ ID: EditSize
-@ Category: Basic
 -->
 
 ## How can I edit an item's size?
-To edit an item's size, you need to call `CraftDataHandler.EditItemSize()`, a method sitting in the `SMLHelper.V2.Handlers` namespace
+To edit an item's size, you need to call `CraftDataHandler.SetItemSize()`, a method sitting in the `SMLHelper.V2.Handlers` namespace
 
 ### Overloads
 
 There are two overloads for this method
 
 ```csharp
-CraftDataHandler.EditItemSize([TechType] techType, [Vector2int] size);
-CraftDataHandler.EditItemSize([TechType] techType, [int] x, [int] y);
+CraftDataHandler.SetItemSize([TechType] techType, [Vector2int] size);
+CraftDataHandler.SetItemSize([TechType] techType, [int] x, [int] y);
 ```
 
 ### Parameters
@@ -37,13 +36,13 @@ Example: `1`
 Using this knowledge, if we wanted to add make the Creepvine Seed Cluster take less space in the inventory, we could do this:
 
 ```csharp
-CraftDataHandler.EditItemSize(TechType.CreepvineSeedCluster, 1, 1);
+CraftDataHandler.SetItemSize(TechType.CreepvineSeedCluster, 1, 1);
 ```
 
 or, this:
 
 ```csharp
-CraftDataHandler.EditItemSize(TechType.CreepvineSeedCluster, new Vector2int(1, 1));
+CraftDataHandler.SetItemSize(TechType.CreepvineSeedCluster, new Vector2int(1, 1));
 ```
 
 Congratulations! You have successfully changed an item's size!

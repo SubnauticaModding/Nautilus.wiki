@@ -1,6 +1,5 @@
 <!--
 @ ID: Home
-@ Category: Introduction
 -->
 
 ## This wiki is currently getting prepared for the `2.0` update!

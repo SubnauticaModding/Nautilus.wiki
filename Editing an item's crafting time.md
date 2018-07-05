@@ -1,17 +1,16 @@
 <!--
 @ ID: EditCraftingTime
-@ Category: Basic
 -->
 
 ## How can I edit an item's crafting time?
-To edit an item's crafting time, you need to call `CraftDataHandler.EditCraftingTime()`, a method sitting in the `SMLHelper.V2.Handlers` namespace
+To edit an item's crafting time, you need to call `CraftDataHandler.SetCraftingTime()`, a method sitting in the `SMLHelper.V2.Handlers` namespace
 
 ### Overloads
 
 There is only one overload for this method
 
 ```csharp
-CraftDataHandler.EditCraftingTime([TechType] techType, [float] time);
+CraftDataHandler.SetCraftingTime([TechType] techType, [float] time);
 ```
 
 ### Parameters
@@ -28,7 +27,7 @@ Example: `0.01f`
 Using this knowledge, if we wanted to add make Titanium Ingots craft faster, we could do this:
 
 ```csharp
-CraftDataHandler.EditCraftingTime(TechType.TitaniumIngot, 0.01f);
+CraftDataHandler.SetCraftingTime(TechType.TitaniumIngot, 0.01f);
 ```
 
 Congratulations! You have enabled fast-craft for titanium ingots!
