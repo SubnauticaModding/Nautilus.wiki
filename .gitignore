@@ -9,3 +9,7 @@ Misc/Wiki app/Properties/AssemblyInfo.cs
 *.ide
 *.lock
 Misc/Wiki app/.vs/Wiki app/v15/.suo
+Misc/Wiki app/obj/Debug/Wiki app.csproj.FileListAbsolute.txt
+*.CopyComplete
+Misc/Wiki app/obj/Debug/Wiki app.exe
+Misc/Wiki app/obj/Debug/Wiki app.pdb

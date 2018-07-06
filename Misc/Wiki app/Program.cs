@@ -63,6 +63,7 @@ namespace SMLHelperWikiApp
                                         {
                                             //Console.WriteLine(line);
                                             line = line.Replace(replaceID, _page.LinkPath);
+                                            line = line.Replace(replaceName, _page.FileName);
                                             //Console.WriteLine(line);
                                             Console.WriteLine($"[INFO] File \"{page.FileName}\" requested link to ID \"{requiredID}\" and found page: \"{_page.LinkPath}\"");
                                             //Console.WriteLine($"[DEBUG] Trying to replace {replaceID} with link {_page.LinkPath}");
@@ -89,7 +90,6 @@ namespace SMLHelperWikiApp
                     Console.WriteLine($"Trying to write {str} to file {page.BaseFilePath}");*/
                     File.WriteAllLines(page.BaseFilePath, newLines);
                 }
-                Console.ReadKey();
             }
             catch (Exception e)
             {

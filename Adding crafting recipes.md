@@ -77,7 +77,7 @@ CraftTreeHandler.AddCraftingNode(CraftTree.Type.Fabricator, techType, "Personal"
 #### Adding multiple recipes to an item
 Subnautica doesn't support multiple recipes for a single item, but there is an easy way to work around this. In the following example, I will show you how to add another recipe for Titanium, by turning one Fire Extinguisher into two Titanium. (Titanium already has a recipe from Scrap Metal)
 
-First of all, you need to add a new item, as described in <!--LINK:1:AddItems::1-->[Adding custom items](./Adding-items)<!--ENDLINK:1--> guide. The `displayName` and `tooltip` parameters are the ones that will show when hovering over the recipe
+First of all, you need to add a new item, as described in <!--LINK:1:AddItems::1-->[Adding items](./Adding-items)<!--ENDLINK:1--> guide. The `displayName` and `tooltip` parameters are the ones that will show when hovering over the recipe
 
 ```csharp
 var techType = TechTypeHandler.AddTechType("DeconstructFireExtinguisherDUMMY", "Deconstruct Fire Extinguisher", "Turn one fire extinguisher into two titanium");

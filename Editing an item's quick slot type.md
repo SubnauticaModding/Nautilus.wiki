@@ -3,7 +3,7 @@
 -->
 
 ## Disclaimer
-The examples depicted below will NOT work alone! You will need to use this in conjunction with <!--LINK:1:EditEquipmentType::1-->[Editing item equipment types](./Editing-an-item's-equipment-type)<!--ENDLINK:1--> and other stuff to make it work. For info on how this can be used, look at <!--LINK:2:AddUpgrades::2-->[Adding custom upgrade modules](./404)<!--ENDLINK:2-->
+The examples depicted below will NOT work alone! You will need to use this in conjunction with <!--LINK:1:EditEquipmentType::1-->[Editing an item's equipment type](./Editing-an-item's-equipment-type)<!--ENDLINK:1--> and other stuff to make it work. For info on how this can be used, look at <!--LINK:2:AddUpgrades::2-->[Adding custom upgrade modules](./404)<!--ENDLINK:2-->
 
 ## What are quick slot types?
 `QuickSlotType` is an enum that describes how an upgrade behaves in the quick slot bar. This only works with upgrades or items that have an `EquipmentType` equal to `CyclopsModule`, `VehicleModule`, `SeamothModule`, `ExosuitModule` and `ExosuitArm`. The possible values for this enum are listed below.

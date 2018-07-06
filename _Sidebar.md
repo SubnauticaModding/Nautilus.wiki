@@ -17,7 +17,7 @@
 * ​<!--LINK:1:AddRecipes::1-->[Adding crafting recipes](./Adding-crafting-recipes)<!--ENDLINK:1-->
 * ​<!--LINK:1:EditSize::1-->[Editing an item's size](./Editing-an-item's-size)<!--ENDLINK:1-->
 * ​<!--LINK:1:EditCraftingTime::1-->[Editing an item's crafting time](./Editing-an-item's-crafting-time)<!--ENDLINK:1-->
-* ​<!--LINK:1:EditBackgroundType::1-->[Editing an item's background color](./Editing-an-item's-background-type)<!--ENDLINK:1-->
+* ​<!--LINK:1:EditBackgroundType::1-->[Editing an item's background type](./Editing-an-item's-background-type)<!--ENDLINK:1-->
 * ​<!--LINK:1:EditEquipmentType::1-->[Editing an item's equipment type](./Editing-an-item's-equipment-type)<!--ENDLINK:1-->
 * ​<!--LINK:1:EditQuickSlotType::1-->[Editing an item's quick slot type](./Editing-an-item's-quick-slot-type)<!--ENDLINK:1-->
 ***
