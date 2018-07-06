@@ -61,9 +61,11 @@ namespace SMLHelperWikiApp
                                     {
                                         if (_page.ID == requiredID)
                                         {
-                                            line.Replace(replaceID, _page.LinkPath);
+                                            //Console.WriteLine(line);
+                                            line = line.Replace(replaceID, _page.LinkPath);
+                                            //Console.WriteLine(line);
                                             Console.WriteLine($"[INFO] File \"{page.FileName}\" requested link to ID \"{requiredID}\" and found page: \"{_page.LinkPath}\"");
-                                            Console.WriteLine($"[DEBUG] Trying to replace required id {requiredID} with link {_page.LinkPath}");
+                                            //Console.WriteLine($"[DEBUG] Trying to replace {replaceID} with link {_page.LinkPath}");
                                             goto done;
                                         }
                                     }
@@ -120,8 +122,8 @@ namespace SMLHelperWikiApp
                 ParsedFilePathWithExtension = path.Substring(Program.folderPath.Length + 1);
                 int index = ParsedFilePathWithExtension.LastIndexOf(".");
                 ParsedFilePath = ParsedFilePathWithExtension.Substring(0, index);
-                LinkPath = ParsedFilePath.Replace(' ', '-');
                 FileName = ParsedFilePath.After(@"\") ?? ParsedFilePath;
+                LinkPath = FileName.Replace(' ', '-');
 
                 string[] rawLines = File.ReadAllLines(path);
                 string[] parsedLines = rawLines.Where(line => line.Trim().StartsWith("@")).ToArray();
