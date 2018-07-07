@@ -11,4 +11,4 @@ If there is something missing or ambiguous, please [create an issue](https://git
   * PrimeSonic: `@PrimeSonic#0667`
   * AlexejheroYTB: `@AlexejheroYTB#1636`
   * OSubMarin: `@DuckFat#0460` 
-  * Vlad-00003: `@Vlad-00003#4401` (inactive)
+  * Vlad-00003: `@Vlad-00003#4401`
