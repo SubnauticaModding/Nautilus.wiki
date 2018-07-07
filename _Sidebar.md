@@ -7,10 +7,10 @@
 * ​<!--LINK:1:Home::1-->[Home](./Home)<!--ENDLINK:1-->
 ***
 ### 1.7 (Old)
-* ​<!--LINK:1:OLDAddItems::1-->[Adding-new-items](./Adding-new-items)<!--ENDLINK:1-->
-* ​<!--LINK:1:OLDAddCraftAbles::1-->[Adding-custom-craft-ables](./Adding-custom-craft-ables)<!--ENDLINK:1-->
-* ​<!--LINK:1:OLDAddIcons::1-->[Adding-custom-icons](./Adding-custom-icons)<!--ENDLINK:1-->
-* ​​<!--LINK:1:OLDAddTabs::1-->[Adding-custom-tabs-to-crafters](./Adding-custom-tabs-to-crafters)<!--ENDLINK:1-->
+* ​<!--LINK:1:OLDAddItems::1-->[Adding new items](./Adding new items)<!--ENDLINK:1-->
+* ​<!--LINK:1:OLDAddCraftAbles::1-->[Adding custom craft-ables](./Adding custom craft-ables)<!--ENDLINK:1-->
+* ​<!--LINK:1:OLDAddIcons::1-->[Adding custom icons](./Adding custom icons)<!--ENDLINK:1-->
+* ​​<!--LINK:1:OLDAddTabs::1-->[Adding custom tabs to crafters](./Adding custom tabs to crafters)<!--ENDLINK:1-->
 ***
 ### Basic
 * ​<!--LINK:1:AddItems::1-->[Adding items](./Adding-items)<!--ENDLINK:1-->

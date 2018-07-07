@@ -1,0 +1,9 @@
+When adding a link, add `<!--LINK:{index}:{id}::{index}-->` before the link and `<!--ENDLINK:{index}-->` after
+
+`{id}` is the page id you want. You can view a list of ids in the `ids.smlwiki` file
+
+`{index}` represents the number of the link on the line (`1` if it's the first link, `2` if it's the second, etc)
+
+There should be no spaces between the custom annotations and the links
+
+Example: `<!--LINK:1:Home::1-->[Home](./Home)<!--ENDLINK:1-->`

@@ -11,7 +11,7 @@ namespace SMLHelperWikiApp
         public static List<WikiPage> wikiPages = new List<WikiPage>();
 
         public const string folderPath = @"D:\Subnautica Mods\SMLHelper.wiki";
-        public const string categoriesPath = @"\categories.smlwiki";
+        public const string idsPath = @"\ids.smlwiki";
         public const string oldPath = @"\Misc\Old pages (1.7)";
 
         public static void Main(string[] args)
@@ -30,7 +30,7 @@ namespace SMLHelperWikiApp
                     WikiPage wikiPage = new WikiPage(file);
                     Console.WriteLine($"Adding wiki page: {wikiPage.FileName} at ID: {wikiPage.ID}");
                     wikiPages.Add(wikiPage);
-                };
+                }
                 foreach (WikiPage page in wikiPages)
                 {
                     string[] lines = File.ReadAllLines(page.BaseFilePath);
@@ -67,13 +67,17 @@ namespace SMLHelperWikiApp
                                             //Console.WriteLine(line);
                                             Console.WriteLine($"[INFO] File \"{page.FileName}\" requested link to ID \"{requiredID}\" and found page: \"{_page.LinkPath}\"");
                                             //Console.WriteLine($"[DEBUG] Trying to replace {replaceID} with link {_page.LinkPath}");
+                                            if (!WikiPage.idFile.ContainsKey(requiredID))
+                                                WikiPage.idFile.Add(requiredID, _page.FileName);
                                             goto done;
                                         }
                                     }
                                     line.Replace(replaceID, "#");
                                     if (!replaceName.Contains($"{{LINK MISSING TO ID: {requiredID.ToUpper()}}}"))
-                                        line.Replace(replaceName, replaceName + $"(LINK MISSING TO ID: {requiredID.ToUpper()})");
+                                        line.Replace(replaceName, $"(LINK MISSING TO ID: {requiredID.ToUpper()})");
                                     Console.WriteLine($"[WARNING] File \"{page.FileName}\" requested link to ID: \"{requiredID}\" but did not find a page");
+                                    if (!WikiPage.idFile.ContainsKey(requiredID))
+                                        WikiPage.idFile.Add(requiredID, "(MISSING PAGE)");
                                     done:;
                                 }
                                 subLine = subLine.After($"<!--ENDLINK:{i}-->");
@@ -90,6 +94,12 @@ namespace SMLHelperWikiApp
                     Console.WriteLine($"Trying to write {str} to file {page.BaseFilePath}");*/
                     File.WriteAllLines(page.BaseFilePath, newLines);
                 }
+                List<string> idlines = new List<string>();
+                foreach (KeyValuePair<string, string> id in WikiPage.idFile.ToList())
+                {
+                    idlines.Add($"{id.Key}: {id.Value}");
+                }
+                File.WriteAllLines(folderPath + idsPath, idlines);
             }
             catch (Exception e)
             {
@@ -103,6 +113,7 @@ namespace SMLHelperWikiApp
     public class WikiPage
     {
         public static Dictionary<string, string> ids = new Dictionary<string, string>();
+        public static Dictionary<string, string> idFile = new Dictionary<string, string>();
 
         public string FileName { get; private set; }
         public string ParsedFilePath { get; private set; }
@@ -144,6 +155,8 @@ namespace SMLHelperWikiApp
                 {
                     ids.Add(ID, LinkPath);
                 }
+                if (!idFile.ContainsKey(ID))
+                    idFile.Add(ID, FileName);
             }
             catch (Exception e)
             {
