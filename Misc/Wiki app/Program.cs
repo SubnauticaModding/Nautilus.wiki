@@ -31,6 +31,7 @@ namespace SMLHelperWikiApp
                     Console.WriteLine($"Adding wiki page: {wikiPage.FileName} at ID: {wikiPage.ID}");
                     wikiPages.Add(wikiPage);
                 }
+                WikiPage.idFile.Add("Separator", "Separator");
                 foreach (WikiPage page in wikiPages)
                 {
                     string[] lines = File.ReadAllLines(page.BaseFilePath);
@@ -97,6 +98,9 @@ namespace SMLHelperWikiApp
                 List<string> idlines = new List<string>();
                 foreach (KeyValuePair<string, string> id in WikiPage.idFile.ToList())
                 {
+                    if (id.Key == "Separator" && id.Value == "Separator")
+                        idlines.Add("");
+                    else
                     idlines.Add($"{id.Key}: {id.Value}");
                 }
                 File.WriteAllLines(folderPath + idsPath, idlines);
@@ -150,6 +154,7 @@ namespace SMLHelperWikiApp
                 if (ids.TryGetValue(ID, out string y))
                 {
                     Console.WriteLine($"[ERROR] ID IS USED MULTIPLE TIMES: \"{ID}\"");
+                    ids.Remove(ID);
                 }
                 else
                 {

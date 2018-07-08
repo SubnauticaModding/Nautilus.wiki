@@ -1,3 +1,4 @@
+AddBuildables: Adding buildable items
 AddRecipes: Adding crafting recipes
 AddItems: Adding items
 EditBackgroundType: Editing an item's background type
@@ -12,5 +13,6 @@ OLDAddCraftAbles: Adding custom craft-ables
 OLDAddIcons: Adding custom icons
 OLDAddTabs: Adding custom tabs to crafters
 OLDAddItems: Adding new items
+
 AddSprites: (MISSING PAGE)
 AddUpgrades: (MISSING PAGE)
