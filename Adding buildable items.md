@@ -2,20 +2,21 @@
 @ ID: AddBuildables
 -->
 
-## How does the game handle items?
-The game has a built-in enum called `TechType`. It contains nearly all of the objects in the game (excluding terrain, of course), such as items, or even creatures. SMLHelper has a handy class allowing you to easily add new items!
+***
+**THIS PAGE IS WORK IN PROGRESS**
+***
 
-## How can I add my own items?
-To add your own items, you need to call `TechTypeHandler.AddTechType()`, a method sitting in the `SMLHelper.V2.Handlers` namespace
+## How can I add buildable items?
+To add buidlable items, you need to make a custom item (More info here: <!--LINK:1:AddItems::1-->[x](./x)<!--ENDLINK:1-->) and link it to a prefab (More info here: <!--LINK:2:AddPrefabs::1-->[x](./x)<!--ENDLINK:2-->)
 
 ### Overloads
 
 There are three overloads for this method
 
 ```csharp
-TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [bool] unlockAtStart = true);
-TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [Atlas.Sprite] sprite, [bool] unlockAtStart = true);
-TechTypeHandler.AddTechType([string] internalName, [string] displayName, [string] tooltip, [UnityEngine.Sprite] sprite, [bool] unlockAtStart = true);
+CraftDataHandler.AddBuildable([string] internalName, [string] displayName, [string] tooltip, [bool] unlockAtStart = true);
+CraftDataHandler.AddBuildable([string] internalName, [string] displayName, [string] tooltip, [Atlas.Sprite] sprite, [bool] unlockAtStart = true);
+CraftDataHandler.AddBuildable([string] internalName, [string] displayName, [string] tooltip, [UnityEngine.Sprite] sprite, [bool] unlockAtStart = true);
 ```
 
 ### Parameters
@@ -40,7 +41,7 @@ Example: `true`
 
 Example: `SpriteManager.Get(TechType.PropulsionCannon)`
 
-* `[UnityEngine.Sprite] sprite` is an optional parameter which, when set correctly, offers the item an image/sprite when seen in the inventory. An `UnityEngine.Sprite` can be obtained from an `AssetBundle`. More details can be found on the <!--LINK:1:AddSprites::1-->[Adding custom item sprites](./Adding-custom-item-sprites)<!--ENDLINK:1--> page
+* `[UnityEngine.Sprite] sprite` is an optional parameter which, when set correctly, offers the item an image/sprite when seen in the inventory. An `UnityEngine.Sprite` can be obtained from an `AssetBundle`. More details can be found on the <!--LINK:1:AddSprites::1-->[(Link missing to ID: AddSprites)](./#)<!--ENDLINK:1--> page
 
 Example: `AssetBundle.LoadFromFile(@"./QMods/WarpCannon/warpcannon.assets").LoadAsset<Sprite>("WarpCannon")`
 
@@ -50,7 +51,7 @@ It is also ideal to store the returning `TechType` as it will be used later on i
 Using this knowledge, if we wanted to add a warp cannon, which had the propulsion cannon sprite, we could do this:
 
 ```csharp
-var item = TechTypeHandler.AddTechType("WarpCannon", "Warp Cannon", "The Warp Cannon is a tool that allows you to warp 30 meters using Warper technology", SpriteManager.Get(TechType.PropulsionCannon));
+var item = CraftDataHandler.AddBuildable("WarpCannon", "Warp Cannon", "The Warp Cannon is a tool that allows you to warp 30 meters using Warper technology", SpriteManager.Get(TechType.PropulsionCannon));
 ```
 
 Congratulations! You have successfully added a new item to the game!

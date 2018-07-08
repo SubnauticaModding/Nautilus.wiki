@@ -15,4 +15,6 @@
 * ​<!--LINK:1:EditEquipmentType::1-->[Editing an item's equipment type](./Editing-an-item's-equipment-type)<!--ENDLINK:1-->
 * ​<!--LINK:1:EditQuickSlotType::1-->[Editing an item's quick slot type](./Editing-an-item's-quick-slot-type)<!--ENDLINK:1-->
 ***
+### Intermediate
+* ​<!--LINK:1:AddBuildables::1-->[Adding buildable items](./Adding-buildable-items)<!--ENDLINK:1-->
 ### MORE COMING SOON

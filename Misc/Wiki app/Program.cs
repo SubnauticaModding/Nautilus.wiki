@@ -74,9 +74,8 @@ namespace SMLHelperWikiApp
                                             goto done;
                                         }
                                     }
-                                    line.Replace(replaceID, "#");
-                                    if (!replaceName.Contains($"{{LINK MISSING TO ID: {requiredID.ToUpper()}}}"))
-                                        line.Replace(replaceName, $"(LINK MISSING TO ID: {requiredID.ToUpper()})");
+                                    line = line.Replace(replaceID, "#");
+                                    line = line.Replace(replaceName, $"(Link missing to ID: {requiredID})");
                                     Console.WriteLine($"[WARNING] File \"{page.FileName}\" requested link to ID: \"{requiredID}\" but did not find a page");
                                     if (!WikiPage.idFile.ContainsKey(requiredID))
                                         WikiPage.idFile.Add(requiredID, "(MISSING PAGE)");
@@ -112,6 +111,7 @@ namespace SMLHelperWikiApp
                 Console.WriteLine(e.StackTrace);
                 Console.ReadKey();
             }
+            Console.ReadKey();
         }
     }
 

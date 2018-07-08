@@ -40,7 +40,7 @@ Example: `true`
 
 Example: `SpriteManager.Get(TechType.PropulsionCannon)`
 
-* `[UnityEngine.Sprite] sprite` is an optional parameter which, when set correctly, offers the item an image/sprite when seen in the inventory. An `UnityEngine.Sprite` can be obtained from an `AssetBundle`. More details can be found on the <!--LINK:1:AddSprites::1-->[Adding custom item sprites](./Adding-custom-item-sprites)<!--ENDLINK:1--> page
+* `[UnityEngine.Sprite] sprite` is an optional parameter which, when set correctly, offers the item an image/sprite when seen in the inventory. An `UnityEngine.Sprite` can be obtained from an `AssetBundle`. More details can be found on the <!--LINK:1:AddSprites::1-->[(Link missing to ID: AddSprites)](./#)<!--ENDLINK:1--> page
 
 Example: `AssetBundle.LoadFromFile(@"./QMods/WarpCannon/warpcannon.assets").LoadAsset<Sprite>("WarpCannon")`
 
