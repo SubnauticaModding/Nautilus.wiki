@@ -8,8 +8,6 @@ namespace SMLHelperWikiApp
 {
     public static class Program
     {
-        public static List<WikiPage> wikiPages = new List<WikiPage>();
-
         public const string folderPath = @"D:\Subnautica Mods\SMLHelper.wiki";
         public const string idsPath = @"\ids.smlwiki";
         public const string oldPath = @"\Misc\Old pages (1.7)";
@@ -18,8 +16,11 @@ namespace SMLHelperWikiApp
         {
             try
             {
+                Console.Clear();
+                WikiPage.wikiPages.Clear();
+                WikiPage.ids.Clear();
+                WikiPage.idFile.Clear();
                 Console.WriteLine("App started");
-                wikiPages.Clear();
                 List<string> files = Directory.GetFiles(folderPath).ToList();
                 files = files.Where(file => file.EndsWith(".md")).ToList();
                 List<string> oldFiles = Directory.GetFiles(folderPath + oldPath).ToList();
@@ -29,10 +30,10 @@ namespace SMLHelperWikiApp
                 {
                     WikiPage wikiPage = new WikiPage(file);
                     Console.WriteLine($"Adding wiki page: {wikiPage.FileName} at ID: {wikiPage.ID}");
-                    wikiPages.Add(wikiPage);
+                    WikiPage.wikiPages.Add(wikiPage);
                 }
                 WikiPage.idFile.Add("Separator", "Separator");
-                foreach (WikiPage page in wikiPages)
+                foreach (WikiPage page in WikiPage.wikiPages)
                 {
                     string[] lines = File.ReadAllLines(page.BaseFilePath);
                     string[] newLines = lines;
@@ -58,7 +59,7 @@ namespace SMLHelperWikiApp
                                 string replaceName = link.Between("[", "]");
                                 if (requiredID != null)
                                 {
-                                    foreach (WikiPage _page in wikiPages)
+                                    foreach (WikiPage _page in WikiPage.wikiPages)
                                     {
                                         if (_page.ID == requiredID)
                                         {
@@ -116,6 +117,8 @@ namespace SMLHelperWikiApp
 
     public class WikiPage
     {
+        public static List<WikiPage> wikiPages = new List<WikiPage>();
+
         public static Dictionary<string, string> ids = new Dictionary<string, string>();
         public static Dictionary<string, string> idFile = new Dictionary<string, string>();
 
