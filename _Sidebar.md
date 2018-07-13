@@ -5,6 +5,7 @@
 ## SMLHelper Wiki
 ### Introduction
 * ​<!--LINK:1:Home::1-->[Home](./Home)<!--ENDLINK:1-->
+* ​<!--LINK:1:QuickStartGuide::1-->[Quick Start Guide](./Quick-Start-Guide)<!--ENDLINK:1-->
 ***
 ### Basic
 * ​<!--LINK:1:AddItems::1-->[Adding items](./Adding-items)<!--ENDLINK:1-->
@@ -17,8 +18,5 @@
 ***
 ### Intermediate
 * ​<!--LINK:1:AddBuildables::1-->[Adding buildable items](./Adding-buildable-items)<!--ENDLINK:1-->
-***
-### Advanced
-* ​<!--LINK:1:Quick-Start-Guide::1-->[Quick Start Guide](./Quick-Start-Guide)<!--ENDLINK:1-->
 ***
 ### MORE COMING SOON
