@@ -1,6 +1,7 @@
-## SMLHelper 2.0 Quick Start Guide for the Impatient Programmer
-If you want to just start exploring the code and want to read the tutorials later, this is the page for you.
-
+# SMLHelper 2.0 Quick Start Guide
+***
+If you just want to start exploring the code, try things out, and read the actual tutorials later, this is the page for you.
+***
 | Class | Access | Namespace | Summary |
 | - | - | - | - |
 |  |  |  |  |
