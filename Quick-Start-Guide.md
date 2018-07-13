@@ -1,3 +1,6 @@
+<!--
+@ ID: QuickStartGuide
+-->
 # SMLHelper 2.0 Quick Start Guide
 ***
 If you just want to start exploring the code, try things out, and read the actual tutorials later, this is the page for you.
