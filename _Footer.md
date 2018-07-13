@@ -13,3 +13,5 @@ If there is something missing or ambiguous, please [create an issue](https://git
   * OSubMarin: `@DuckFat#0460` 
   * PrimeSonic: `@PrimeSonic#0667`
   * Vlad-00003: `@Vlad-00003#4401`
+
+Want to be notified every time a page is released? **[Subscribe](mailto:alexejhero@gmail.com?subject=[WIKI SUBSCRIBE]&body=Enter your username here:)** 
