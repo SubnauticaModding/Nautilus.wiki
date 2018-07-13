@@ -4,7 +4,7 @@
 
 ## SMLHelper Wiki
 ### Introduction
-* ​<!--LINK:1:Home::1-->[Home](./Home)<!--ENDLINK:1-->
+* ​<!--LINK:1:Home::1-->[First Steps](./Home)<!--ENDLINK:1-->
 * ​<!--LINK:1:QuickStartGuide::1-->[Quick Start Guide](./Quick-Start-Guide)<!--ENDLINK:1-->
 ***
 ### Basic
