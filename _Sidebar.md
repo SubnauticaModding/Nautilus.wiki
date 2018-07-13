@@ -17,4 +17,6 @@
 ***
 ### Intermediate
 * ​<!--LINK:1:AddBuildables::1-->[Adding buildable items](./Adding-buildable-items)<!--ENDLINK:1-->
+### Advanced
+* ​<!--LINK:1:Quick-Start-Guide::1-->[Quick Start Guide](./Quick-Start-Guide)<!--ENDLINK:1-->
 ### MORE COMING SOON
