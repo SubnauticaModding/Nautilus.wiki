@@ -3,7 +3,7 @@
 -->
 
 ***
-**THIS PAGE IS WORK IN PROGRESS**
+**THIS PAGE IS NOT MEANT FOR PUBLIC USE YET**
 ***
 
 ## How can I add buildable items?
