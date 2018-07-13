@@ -1,9 +1,9 @@
 <!--
 @ ID: QuickStartGuide
 -->
-# SMLHelper 2.0 Quick Start Guide
+# SMLHelper V2 Quick Start Guide
 ***
-If you just want to start exploring the code, try things out, and read the actual tutorials later, this is the page for you.
+Here you will find a quick listing of all the classes and namespaces provided by SMLHelper V2 for your mods to use.
 ***
 | Class | Access | Namespace | Summary |
 | - | - | - | - |
