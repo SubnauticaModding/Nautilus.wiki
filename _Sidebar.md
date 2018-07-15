@@ -16,5 +16,7 @@
 * ​<!--LINK:1:EditEquipmentType::1-->[Editing an item's equipment type](./Editing-an-item's-equipment-type)<!--ENDLINK:1-->
 * ​<!--LINK:1:EditQuickSlotType::1-->[Editing an item's quick slot type](./Editing-an-item's-quick-slot-type)<!--ENDLINK:1-->
 ***
-### _More pages coming soon_
+### Intermediate
+* ​<!--LINK:1:CrossModItemSupport::1-->[Using items from other mods](./Cross-mod-item-support)<!--ENDLINK:1-->
 ***
+### _More pages coming soon_
