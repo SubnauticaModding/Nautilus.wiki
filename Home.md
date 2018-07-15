@@ -1,7 +1,9 @@
 <!--
 @ ID: Home
 -->
-## Welcome to the official wiki for SMLHelper V2! (Modding Helper v2.x.x)
+## Welcome to the official wiki for SMLHelper! (Modding Helper)
+
+_Last updated for version `2.0`_
 
 **This wiki will not provide an intro to C# tutorial, nor will it show you on how to set up Visual Studio. (You should know that already)**
 
