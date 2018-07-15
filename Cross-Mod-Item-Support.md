@@ -1,3 +1,7 @@
+<!--
+@ ID: CrossModItemSupport
+-->
+
 One of the advantages of having SMLHelper manage the addition of new items and keep track of them between game loads is that now you have a way of addressing items added by mod without having to directly reference that mod's dll.  
 **_Remember, as a courtesy, check with the mod's author and make sure they're cool with you incorporating part of their work into your mod._**
 
