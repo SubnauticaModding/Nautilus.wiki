@@ -50,7 +50,7 @@ It is also ideal to store the returning `TechType` as it will be used later on i
 Using this knowledge, if we wanted to add a warp cannon, which had the propulsion cannon sprite, we could do this:
 
 ```csharp
-TeccType myTechType = TechTypeHandler.AddTechType("WarpCannon", "Warp Cannon", "The Warp Cannon is a tool that allows you to warp 30 meters using Warper technology", SpriteManager.Get(TechType.PropulsionCannon));
+TechType myTechType = TechTypeHandler.AddTechType("WarpCannon", "Warp Cannon", "The Warp Cannon is a tool that allows you to warp 30 meters using Warper technology", SpriteManager.Get(TechType.PropulsionCannon));
 ```
 
 Congratulations! You have successfully added a new item to the game!
