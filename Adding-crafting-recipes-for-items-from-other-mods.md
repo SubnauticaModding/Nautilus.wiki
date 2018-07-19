@@ -1,5 +1,5 @@
 <!--
-@ ID: AddItemsFromOtherModsToYourTree
+@ ID: RecipesForItemsFromOtherMods
 -->
 
 If you haven't looked at [Using items from other mods](https://github.com/ahk1221/SMLHelper/wiki/Using-items-from-other-mods) yet, you probably should do that first since it explains how this is all possible in the first place.
