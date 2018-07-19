@@ -18,5 +18,6 @@
 ***
 ### Intermediate
 * ​<!--LINK:1:UsingItemsFromOtherMods::1-->[Using items from other mods](./Using-items-from-other-mods)<!--ENDLINK:1-->
+* [Adding crafting recipes for items from other mods](./Adding-crafting-recipes-for-items-from-other-mods)
 ***
 ### _More pages coming soon_
