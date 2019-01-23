@@ -21,3 +21,5 @@ All you do is inherit one of these classes and override as needed.
 The class you create will represent the modded prefab for the item in the game.
 
 The Visual Studio/Intellisense documentation will guide you through what each of these `abstract` and `virtual` are for.
+
+Note that if you are creating an item an is intended to interact with other, existing items in the game, such as creating your own equipment, upgrade modules, batteries, and so on, then you will to include the necessary patches to make sure your item behaves as intended.
