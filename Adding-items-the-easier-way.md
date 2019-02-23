@@ -22,4 +22,7 @@ The class you create will represent the modded prefab for the item in the game.
 
 The Visual Studio/Intellisense documentation will guide you through what each of these `abstract` and `virtual` are for.
 
+Once you are ready, just call the `Patch()` method on an instance of your class to get the ball rolling.  
+These classes were design to handle all the core patching needed to get a modded item up and running.
+
 Note that if you are creating an item an is intended to interact with other, existing items in the game, such as creating your own equipment, upgrade modules, batteries, and so on, then you will to include the necessary patches to make sure your item behaves as intended.
