@@ -23,4 +23,3 @@ Here you will find a quick listing of all the classes and namespaces provided by
 | **ReflectionHelper** | static |  SMLHelper.V2.Utility | Provides extension methods for simple Reflection calls |
 | **ImageUtils** | static |  SMLHelper.V2.Utility | Loads external images into Unity formats |
 | **SaveUtils** | static |  SMLHelper.V2.Utility | Provides save game directory paths |
-| **PatchUtils** | static |  SMLHelper.V2.Utility | Manual patching of any List and Dictionary you point it to |
