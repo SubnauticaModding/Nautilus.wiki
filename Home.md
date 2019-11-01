@@ -11,3 +11,8 @@ To get started, reference the dll file `SMLHelper.dll` located in your Subnautic
 
 The file `SMLHelper.xml` is also available there and will provide Visual Studio with documentation tooltips for all the methods, classes, and fields provided by SMLHelper.
 You do not need to reference this file directly. It is implicitly referenced when you add the dll to your project.
+
+---
+
+Because development of this library outpaced the updates to the wiki, it's recommended that you make use of the XML documentation (viewable from within Visual Studio).  
+The **[Quick Start Guide](https://github.com/QModManager/SMLHelper/wiki/Quick-Start-Guide)** is perhaps the best place to start if  this is your first time looking at this wiki and using SMLHelper.
