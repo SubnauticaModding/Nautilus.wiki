@@ -15,4 +15,7 @@ You do not need to reference this file directly. It is implicitly referenced whe
 ---
 
 Because development of this library outpaced the updates to the wiki, it's recommended that you make use of the XML documentation (viewable from within Visual Studio).  
+
 The **[Quick Start Guide](https://github.com/QModManager/SMLHelper/wiki/Quick-Start-Guide)** is perhaps the best place to start if  this is your first time looking at this wiki and using SMLHelper.
+
+If you are looking to use SMLHelper primarily to mod in your own custom items, it is recommended you use the newer style of [Adding items the easier way](https://github.com/QModManager/SMLHelper/wiki/Adding-items-the-easier-way) rather than the legacy way that used `ModPrefab` directly.
