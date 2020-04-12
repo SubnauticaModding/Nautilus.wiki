@@ -13,6 +13,7 @@ Depending on the complexity of your item, you may need to include your own custo
   * Used for items created using the Habitat Builder
 * **Class:** [Craftable](https://github.com/SMLHelper/SMLHelper/blob/2.x/SMLHelper/Assets/Craftable.cs)
   * Used for items created using a fabricator
+  * See also [Equipable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Equipable.cs) for equipment items
 
 All these are `abstract` classes which all inherit from the [ModPrefab](https://github.com/SMLHelper/SMLHelper/blob/2.x/SMLHelper/Assets/ModPrefab.cs) class.  
 What is special about them is that they offer additional `abstract` and `virtual` properties that will help guide you through all the requirements needed to get your item into the game without missing anything important.
