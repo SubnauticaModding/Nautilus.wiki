@@ -1,6 +1,3 @@
-> This page assumes you have at least glanced through the [Adding items](https://github.com/SMLHelper/SMLHelper/wiki/Adding-items) page.  
-> If you've looking through all that and asked yourself "_How am I going to remember all that every time I want to add an item?_" then this section is for you.
-
 As of version **2.0.4**, a new set of classes was added to the `SMLHelper.V2.Assets` namespace.  
 These classes were created to greatly simplify the process of adding items into the game for all common use cases.  
 Depending on the complexity of your item, you may need to include your own custom prefab handling.
