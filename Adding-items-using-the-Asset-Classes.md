@@ -3,12 +3,12 @@ These classes were created to greatly simplify the process of adding items into 
 Depending on the complexity of your item, you may need to include your own custom prefab handling.
 
 **There are three classes you will want to know about**
-* **Class:** [Spawnable](https://github.com/SMLHelper/SMLHelper/blob/2.x/SMLHelper/Assets/Spawnable.cs)  
+* **Class:** [Spawnable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Spawnable.cs)  
   * Used for any item that can be spawned in the game and could be added to the player's inventory.
   * _Requires you to handle your own spawning._
-* **Class:** [Buildable](https://github.com/SMLHelper/SMLHelper/blob/2.x/SMLHelper/Assets/Buildable.cs)
+* **Class:** [Buildable](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/Buildable.cs)
   * Used for items created using the Habitat Builder
-* **Class:** [Craftable](https://github.com/SMLHelper/SMLHelper/blob/2.x/SMLHelper/Assets/Craftable.cs)
+* **Class:** [Craftable](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/Craftable.cs)
   * Used for items created using a fabricator
   * See also [Equipable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Equipable.cs) for equipment items
 
@@ -17,10 +17,29 @@ What is special about them is that they offer additional `abstract` and `virtual
 
 All you do is inherit one of these classes and override as needed.  
 The class you create will represent the modded prefab for the item in the game.
+```CS
+using SMLHelper.V2.Assets;
+
+internal class MyItem : Craftable
+{
+}
+```
 
 The Visual Studio/Intellisense documentation will guide you through what each of these `abstract` and `virtual` are for.
 
 Once you are ready, just call the `Patch()` method on an instance of your class to get the ball rolling.  
 These classes were design to handle all the core patching needed to get a modded item up and running.
+```CS
+[QModCore]
+public static void MyMainClass
+{
+    [QModPatch]
+    public static void MyModPatch()
+    {
+        var myItem = new MyItem();
+        myItem.Patch(); 
+    }
+}
+```
 
 Note that if you are creating an item an is intended to interact with other, existing items in the game, such as creating your own equipment, upgrade modules, batteries, and so on, then you will to include the necessary patches to make sure your item behaves as intended.
