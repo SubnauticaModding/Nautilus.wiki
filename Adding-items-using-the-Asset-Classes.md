@@ -2,15 +2,22 @@ As of version **2.0.4**, a new set of classes was added to the `SMLHelper.V2.Ass
 These classes were created to greatly simplify the process of adding items into the game for all common use cases.  
 Depending on the complexity of your item, you may need to include your own custom prefab handling.
 
-**There are three classes you will want to know about**
-* **Class:** [Spawnable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Spawnable.cs)  
-  * Used for any item that can be spawned in the game and could be added to the player's inventory.
-  * _Requires you to handle your own spawning._
-* **Class:** [Buildable](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/Buildable.cs)
-  * Used for items created using the Habitat Builder
-* **Class:** [Craftable](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/Craftable.cs)
-  * Used for items created using a fabricator
-  * See also [Equipable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Equipable.cs) for equipment items
+**There are a few classes you will want to know about**
+- **[Spawnable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Spawnable.cs)**
+  - Used for any item that can be spawned in the game and _could_ be added to the player's inventory.
+  - _Requires you to handle your own spawning._
+- **[Buildable](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/Buildable.cs)**
+  - Used for items created using the Habitat Builder
+  - Implements `Spawable`
+- **[Craftable](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/Craftable.cs)**
+  - Used for items created using a fabricator
+  - Implements `Spawable`
+- **[Equipable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Equipable.cs)**
+  - Used for upgrade modules that go into Equipment slots
+  - Implements `Craftable`
+- **[CustomFabricator](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/CustomFabricator.cs)**
+  - Used for easily adding new fabricators into the game with new crafting trees
+  - Implements `Buildable`
 
 All these are `abstract` classes which all inherit from the [ModPrefab](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/ModPrefab.cs) class.  
 What is special about them is that they offer additional `abstract` and `virtual` properties that will help guide you through all the requirements needed to get your item into the game without missing anything important.  
