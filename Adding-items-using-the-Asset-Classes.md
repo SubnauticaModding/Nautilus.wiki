@@ -45,4 +45,4 @@ public static void MyMainClass
 }
 ```
 
-Note that if you are creating an item an is intended to interact with other, existing items in the game, such as creating your own equipment, upgrade modules, batteries, and so on, then you will to include the necessary patches to make sure your item behaves as intended.
+**Remember**: These classes only handle basic functionality. Any other custom behavior or interaction will require that you include the necessary patches or custom code to make sure your item behaves as intended.
