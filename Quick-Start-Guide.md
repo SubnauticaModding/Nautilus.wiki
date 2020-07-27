@@ -9,21 +9,21 @@ Here you will find a quick listing of all the classes and namespaces provided by
 | - | - | - | - |
 | _**Handlers **_|
 |  |
-| **TechTypeHandler** | static | SMLHelper.V2.Handlers | Adds/Edits items and configures all sorts of in-game settings for them |
+| **TechTypeHandler** | static | SMLHelper.V2.Handlers | Registers New Techtypes and check for Modded TechTypes |
 | **SpriteHandler** | static | SMLHelper.V2.Handlers | Manages in-game sprites from both new and existing assets |
-| **PrefabHandler** | static | SMLHelper.V2.Handlers | Registers your ModPrefab for your new items to the game world |
+| **PrefabHandler** | static | SMLHelper.V2.Handlers | Registers your ModPrefab for your new GameObject to the game world |
 | **OptionsPanelHandler** | static | SMLHelper.V2.Handlers | Registers your ModOptions for handling mod configs in game's pause menu |
 | **LanguageHandler** | static | SMLHelper.V2.Handlers | Registers new keyed text entries |
-| **KnownTechHandler** | static | SMLHelper.V2.Handlers | Configures how and when craftable items are unlocked |
+| **KnownTechHandler** | static | SMLHelper.V2.Handlers | Configures how and when craftable GameObjects are unlocked |
+| **PDAHandler** | static |  SMLHelper.V2.Handlers | Manages add/editing Scanner entries |
 | **CraftTreeHandler** | static | SMLHelper.V2.Handlers | Edit crafting trees or create new ones |
-| **CraftDataHandler** | static | SMLHelper.V2.Handlers | Sets recipes and other properties that involved with new item instances |
-| **BioReactorHandler** | static |  SMLHelper.V2.Handlers | Sets energy outputs of items in the Bioreactor |
-| **FishHandler** | static |  SMLHelper.V2.Handlers | Manages registering of fish into the game |
+| **CraftDataHandler** | static | SMLHelper.V2.Handlers | Sets recipes and other properties that involved with new GameObject instances |
+| **BioReactorHandler** | static |  SMLHelper.V2.Handlers | Sets energy outputs of GameObjects in the Bioreactor |
+| **FishHandler** | static |  SMLHelper.V2.Handlers | Manages registering of fish GameObjects into the game |
 | **ItemActionHandler** | static |  SMLHelper.V2.Handlers | Manages registering your custom middle click actions for items |
 | **LootDistributionHandler** | static |  SMLHelper.V2.Handlers | Manages adding and altering the Loot Distribution of the game |
 | **WorldEntityDatabaseHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom gameobject data into the World Entity Database for use in the LootDistributionHandler|
 | **PDAEncyclopediaHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom Encyclopedia entries |
-| **PDAHandler** | static |  SMLHelper.V2.Handlers | Manages add/editing Scanner entries |
 | **PingHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom beacon icons |
 |  |
 | _**Crafting  **_|
