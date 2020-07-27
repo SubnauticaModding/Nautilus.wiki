@@ -29,8 +29,6 @@ _Please note that some pages are under construction and the links to them will b
 * [Texture/Sprite Utilities]
 * [Adding/Playing Audio]
 * [Config Files using Abstract Json Config class]
-
-[Advanced Utilities]
 * [Registering OnSave/OnQuit Actions]
 
 [Language]
