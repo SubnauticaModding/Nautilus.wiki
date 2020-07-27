@@ -19,7 +19,7 @@ Depending on the complexity of your GameObject, you may need to include your own
         - Used for upgrade modules that go into Equipment slots
 
 All these are `abstract` classes which all inherit from the [ModPrefab](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/ModPrefab.cs) class.
-What is special about them is that they offer additional `abstract` and `virtual` properties that will help guide you through all the requirements needed to get your item into the game without missing anything important.  
+What is special about them is that they offer additional `abstract` and `virtual` properties that will help guide you through all the requirements needed to get your item into the game without missing anything important.  Each one adding and building upon what it inherits from to make adding your custom GameObject as simple as we can.
 ##### _Reference: [Implementing an abstract class in Visual Studio](https://docs.microsoft.com/en-us/visualstudio/ide/reference/implement-abstract-class?view=vs-2019)_
 
 All you do is inherit one of these classes and override as needed.  
