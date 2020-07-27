@@ -1,3 +1,5 @@
+_please note that some pages are under construction and the links to them will be enabled as they are completed_
+
 [Home](https://github.com/SubnauticaModding/SMLHelper/wiki)  
 [Quick Start Guide](https://github.com/SubnauticaModding/SMLHelper/wiki/Quick-Start-Guide)
 
