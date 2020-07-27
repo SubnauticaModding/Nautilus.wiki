@@ -8,6 +8,7 @@ _Please note that some pages are under construction and the links to them will b
 * [Custom Scanner Unlocks]
 * [Items/GameObjects to the Spawning System]
 * [Recipes to uncraftable items]
+* [Custom Mouse Click Actions]
 
 [Editing]
 * [Background Type](https://github.com/SubnauticaModding/SMLHelper/wiki/Background-Type)
@@ -18,7 +19,6 @@ _Please note that some pages are under construction and the links to them will b
 * [Recipes for craftable items]
 * [Harvest Settings]
 * [BioReactor Fuel Values]
-* [Custom Mouse Click Actions]
 * [Scanning Count/Time]
 * [Spawning (Where/How often/How many)]
 
