@@ -32,7 +32,6 @@ _Please note that some pages are under construction and the links to them will b
 
 [Advanced Utilities]
 * [Registering OnSave/OnQuit Actions]
-* [Reflection Helper]
 
 [Language]
 * [Customizing mod text using Language Overrides](https://github.com/SubnauticaModding/SMLHelper/wiki/Customizing-mod-text-using-Language-Overrides)
