@@ -7,6 +7,8 @@ Here you will find a quick listing of all the classes and namespaces provided by
 ***
 | Class | Access | Namespace | Summary |
 | - | - | - | - |
+| _**Handlers **_|
+|  |
 | **TechTypeHandler** | static | SMLHelper.V2.Handlers | Adds/Edits items and configures all sorts of in-game settings for them |
 | **SpriteHandler** | static | SMLHelper.V2.Handlers | Manages in-game sprites from both new and existing assets |
 | **PrefabHandler** | static | SMLHelper.V2.Handlers | Registers your ModPrefab for your new items to the game world |
@@ -16,10 +18,36 @@ Here you will find a quick listing of all the classes and namespaces provided by
 | **CraftTreeHandler** | static | SMLHelper.V2.Handlers | Edit crafting trees or create new ones |
 | **CraftDataHandler** | static | SMLHelper.V2.Handlers | Sets recipes and other properties that involved with new item instances |
 | **BioReactorHandler** | static |  SMLHelper.V2.Handlers | Sets energy outputs of items in the Bioreactor |
+| **FishHandler** | static |  SMLHelper.V2.Handlers | Manages registering of fish into the game |
+| **ItemActionHandler** | static |  SMLHelper.V2.Handlers | Manages registering your custom middle click actions for items |
+| **LootDistributionHandler** | static |  SMLHelper.V2.Handlers | Manages adding and altering the Loot Distribution of the game |
+| **WorldEntityDatabaseHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom gameobject data into the World Entity Database for use in the LootDistributionHandler|
+| **PDAEncyclopediaHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom Encyclopedia entries |
+| **PDAHandler** | static |  SMLHelper.V2.Handlers | Manages adding/editing Scanner entries |
+| **PingHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom beacon icons |
+|  |
+| _**Crafting  **_|
+|  |
 | **TechData** | new |  SMLHelper.V2.Crafting | Represents an in-game crafting recipe  |
+| **RecipeData** | new |  SMLHelper.V2.Crafting | Equals TechData but for BelowZero instead.  |
 | **ModCraftTreeNode** | instance |  SMLHelper.V2.Crafting | Starts a new custom craft tree when created from CraftTreeHandler |
+|  |
+| _**Assets **_|
+|  |
 | **ModPrefab** | inherit |  SMLHelper.V2.Assets | Inherit this and pass it to the PrefabHandler to add your own Unity Prefabs  |
+| **Spawnable** | inherit |  SMLHelper.V2.Assets | Inherits from ModPrefab |
+| **PdaItem** | inherit |  SMLHelper.V2.Assets | Inherits from Spawnable |
+| **Buildable** | inherit |  SMLHelper.V2.Assets | Inherits from PdaItem |
+| **CustomFabricator** | inherit |  SMLHelper.V2.Assets | Inherits from Buildable |
+| **Craftable** | inherit |  SMLHelper.V2.Assets | Inherits from PdaItem |
+| **Equipable** | inherit |  SMLHelper.V2.Assets | Inherits from Craftable |
+|  |
+| _**Options and Utilities **_|
+|  |
 | **ModOptions** | inherit |  SMLHelper.V2.Options | Inherit this and pass it to the OptionsPanelHandler to add your in-game options  |
 | **ReflectionHelper** | static |  SMLHelper.V2.Utility | Provides extension methods for simple Reflection calls |
 | **ImageUtils** | static |  SMLHelper.V2.Utility | Loads external images into Unity formats |
+| **SaveUtils** | static |  SMLHelper.V2.Utility | Provides save game directory paths |
+| **AudioUtils** | static |  SMLHelper.V2.Utility | Create and Play Custom Sounds from .wav files |
+| **PlayerPrefsExtra** | static |  SMLHelper.V2.Utility | Utility methods that simplify calls into PlayerPrefs for quick custom save data |
 | **SaveUtils** | static |  SMLHelper.V2.Utility | Provides save game directory paths |
