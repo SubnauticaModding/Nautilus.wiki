@@ -40,7 +40,7 @@ Once you are ready, just call the `Patch()` method on an instance of your class 
 These classes were design to handle all the core patching needed to get a modded GameObject up and running.
 ```CS
 [QModCore]
-public static void MyMainClass
+public static class MyMainClass
 {
     [QModPatch]
     public static void MyModPatch()
