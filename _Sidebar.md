@@ -4,7 +4,7 @@
 [Adding]
 * [Adding Items/GameObjects using Asset Classes](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-GameObjects-using-Asset-Classes)
 * [Adding Custom Scanner Unlocks]
-* [Adding Item to the Spawning System]
+* [Adding Items/GameObjects to the Spawning System]
 
 [Editing]
 * [Background Type](https://github.com/SubnauticaModding/SMLHelper/wiki/Background-Type)
