@@ -5,7 +5,8 @@
 
 _Last updated for version `2.0`_
 
-> ### **This wiki has information on the capabilities of SMLHelper and ASSUMES you already know C# and how to use your IDE**
+> ### **This wiki has information on the capabilities of SMLHelper  
+you will need to already know C# and how to use your IDE**
 
 To get started, reference the dll file `SMLHelper.dll` located in your Subnautica directory, under `QMods/Modding Helper/SMLHelper.dll` or in your BelowZero directory, under `QMods/SMLHelper_BZ/SMLHelper.dll`
 
