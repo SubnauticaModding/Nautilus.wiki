@@ -1,8 +1,9 @@
 > If you play the game in a language not supported by your mod, or you just want to customize the in-game text for any reason, this section is for you.
 
+### *!!!_Warning_!!!* Not all mods will support this option.
 ## How to replace the in-game text for any mod created with SMLHelper
 
-#### Step 1 - Generate the original language files
+### Step 1 - Generate the original language files
 - Once you've updated to at least version **2.0.5** start the game until you are at the main menu.
 - Exit the game.
 - The original language files will be in `/QMods/Modding Helper/Language/Originals`
