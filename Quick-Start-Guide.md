@@ -25,6 +25,7 @@ Here you will find a quick listing of all the classes and namespaces provided by
 | **WorldEntityDatabaseHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom gameobject data into the World Entity Database for use in the LootDistributionHandler|
 | **PDAEncyclopediaHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom Encyclopedia entries |
 | **PingHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom beacon icons |
+| **IngameMenuHandler** | static |  SMLHelper.V2.Handlers | Register events that happen when a player saves or quits |
 |  |
 | _**Crafting  **_|
 |  |
