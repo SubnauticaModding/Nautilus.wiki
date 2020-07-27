@@ -15,7 +15,7 @@ CraftDataHandler.SetCraftingTime([TechType] techType, [float] time);
 
 ### Parameters
 
-* `[TechType] techType` is the item for which you want to modify the crafting time. This can be both an existing and a custom item.
+* `[TechType] techType` is the item for which you want to modify the crafting time. This can be both an existing or a custom item.
 
 Example: `TechType.TitaniumIngot`
 
