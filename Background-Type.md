@@ -2,7 +2,7 @@
 @ ID: EditBackgroundType
 -->
 
-## How does the game handle background colors?
+## How does the game handle background colors for items?
 The game has a built-in enum called `BackgroundType`, which sits in the `CraftData` class. The possible values for this enum are listed below.
 
 ```csharp
