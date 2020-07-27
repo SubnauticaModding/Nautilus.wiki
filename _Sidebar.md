@@ -17,7 +17,7 @@ _Please note that some pages are under construction and the links to them will b
 * [Quick Slot Type](https://github.com/SubnauticaModding/SMLHelper/wiki/Quick-Slot-Type)
 * [Size in Inventory](https://github.com/SubnauticaModding/SMLHelper/wiki/Size)
 * [Recipes for craftable items]
-* [Harvest Settings]
+* [Harvest Settings]()
 * [BioReactor Fuel Values]
 * [Scanning Count/Time]
 * [Spawning (Where/How often/How many)]
