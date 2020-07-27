@@ -4,7 +4,7 @@
 
 ## How does the game BioReactor Fuel Values?
 
-There is a dictionary in BaseBioReactor called charge, where the Key is a TechType and the value is a float.
+There is a dictionary in `BaseBioReactor` called `charge`, where the Key is a TechType and the value is a float.
 
 ## How can I change an item's fuel value?
 To edit an item's fuel value, you need to call the `BioReactorHandler.SetBioReactorCharge()` method sitting in the `SMLHelper.V2.Handlers` namespace
