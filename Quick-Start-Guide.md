@@ -7,7 +7,7 @@ Here you will find a quick listing of all the classes and namespaces provided by
 ***
 | Class | Access | Namespace | Summary |
 | - | - | - | - |
-| _**Handlers **_|
+| _**Handlers**_|
 |  |
 | **TechTypeHandler** | static | SMLHelper.V2.Handlers | Registers New Techtypes and check for Modded TechTypes |
 | **SpriteHandler** | static | SMLHelper.V2.Handlers | Manages in-game sprites from both new and existing assets |
