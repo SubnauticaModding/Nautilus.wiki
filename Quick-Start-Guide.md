@@ -23,7 +23,7 @@ Here you will find a quick listing of all the classes and namespaces provided by
 | **LootDistributionHandler** | static |  SMLHelper.V2.Handlers | Manages adding and altering the Loot Distribution of the game |
 | **WorldEntityDatabaseHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom gameobject data into the World Entity Database for use in the LootDistributionHandler|
 | **PDAEncyclopediaHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom Encyclopedia entries |
-| **PDAHandler** | static |  SMLHelper.V2.Handlers | Manages adding/editing Scanner entries |
+| **PDAHandler** | static |  SMLHelper.V2.Handlers | Manages add/editing Scanner entries |
 | **PingHandler** | static |  SMLHelper.V2.Handlers | Manages adding custom beacon icons |
 |  |
 | _**Crafting  **_|
