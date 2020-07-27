@@ -5,6 +5,7 @@
 * [Adding Items/GameObjects using Asset Classes](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-GameObjects-using-Asset-Classes)
 * [Adding Custom Scanner Unlocks]
 * [Adding Items/GameObjects to the Spawning System]
+* [Adding Recipes to uncraftable items]
 
 [Editing]
 * [Background Type](https://github.com/SubnauticaModding/SMLHelper/wiki/Background-Type)
@@ -12,6 +13,7 @@
 * [Equipment Type](https://github.com/SubnauticaModding/SMLHelper/wiki/Equipment-Type)
 * [Quick Slot Type](https://github.com/SubnauticaModding/SMLHelper/wiki/Quick-Slot-Type)
 * [Size in Inventory](https://github.com/SubnauticaModding/SMLHelper/wiki/Size)
+* [Editing Recipes for craftable items]
 * [Harvest Settings]
 * [BioReactor Fuel Values]
 * [Custom Mouse Click Actions]
