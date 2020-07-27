@@ -7,7 +7,7 @@ _Last updated for version `2.0`_
 
 > ### **This wiki will not provide an intro to C# tutorial, nor will it show you on how to set up Visual Studio.<br>(You should know that already)**
 
-To get started, reference the dll file `SMLHelper.dll` located in your Subnautica directory, under `QMods/Modding Helper/SMLHelper.dll`
+To get started, reference the dll file `SMLHelper.dll` located in your Subnautica directory, under `QMods/Modding Helper/SMLHelper.dll` or in your BelowZero directory, under `QMods/SMLHelper_BZ/SMLHelper.dll`
 
 The file `SMLHelper.xml` is also available there and will provide Visual Studio with documentation tooltips for all the methods, classes, and fields provided by SMLHelper.
 You do not need to reference this file directly. It is implicitly referenced when you add the dll to your project.
