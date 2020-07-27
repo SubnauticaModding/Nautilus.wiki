@@ -18,7 +18,7 @@ _Please note that some pages are under construction and the links to them will b
 * [Size in Inventory](https://github.com/SubnauticaModding/SMLHelper/wiki/Size)
 * [Recipes for craftable items]
 * [Harvest Settings](https://github.com/SubnauticaModding/SMLHelper/wiki/Harvest-Settings)
-* [BioReactor Fuel Values]
+* [BioReactor Fuel Values](https://github.com/SubnauticaModding/SMLHelper/wiki/BioReactor-Fuel-Values)
 * [Scanning Count/Time]
 * [Spawning (Where/How often/How many)]
 
