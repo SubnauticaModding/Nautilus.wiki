@@ -28,7 +28,7 @@ _Please note that some pages are under construction and the links to them will b
 * [Using items from other mods](https://github.com/SubnauticaModding/SMLHelper/wiki/Using-items-from-other-mods)
 * [Texture/Sprite Utilities]
 * [Adding/Playing Audio]
-* [Config Files using Abstract Json Config class](../Config-Files-using-Abstract-Json-Config-class)
+* [Config Files using Abstract Json Config class](https://github.com/SubnauticaModding/SMLHelper/wiki/Config-Files-using-Abstract-Json-Config-class)
 * [Registering OnSave/OnQuit Actions]
 
 [Language]
