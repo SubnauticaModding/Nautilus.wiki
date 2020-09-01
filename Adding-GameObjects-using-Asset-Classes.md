@@ -6,7 +6,7 @@ Depending on the complexity of your GameObject, you may need to include your own
 - **[Spawnable](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Spawnable.cs)** :`ModPrefab`
   - Used for any item that can be spawned in the game and _could_ be added to the player's inventory.
   - _Requires you to handle your own spawning but has optional ability to add to the random spawn table._
-  - **[PdaItem](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/Spawnable.cs)** :`Spawable`
+  - **[PdaItem](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Assets/PdaItem.cs)** :`Spawable`
     - Used to add PDA/Scanner data to a Spawnable object.
     - Can be used to make Custom Scanner Fragments.
     - **[Buildable](https://github.com/SMLHelper/SMLHelper/blob/master/SMLHelper/Assets/Buildable.cs)** :`PdaItem`
