@@ -80,7 +80,7 @@ public class MyConfig : ConfigFile
     }
 }
 ```
-See [`MenuAttribute`](#menuattribute), and [`ToggleAttribute `](#toggleattribute) and [`OnChangeAttribute`](#onchangeattribute) in the [attribute reference](#attribute-reference) for more information on these attributes.
+See [`MenuAttribute`](#menuattribute), [`ToggleAttribute`](#toggleattribute) and [`OnChangeAttribute`](#onchangeattribute) in the [attribute reference](#attribute-reference) for more information on these attributes.
 
 ### Attribute Reference
 | <h4>`MenuAttribute`</h4> | |
