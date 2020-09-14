@@ -20,9 +20,9 @@ using SMLHelper.V2.Json;
 using UnityEngine;
 public class MyConfig : ConfigFile
 {
-    public int MyInt { get; internal set; } = -1; // default value
-    public bool MyBool { get; internal set; } = true; // default value
-    public KeyCode MyKeyCode { get; internal set; } = KeyCode.Space; // default value
+    public int MyInt = -1; // default value
+    public bool MyBool = true; // default value
+    public KeyCode MyKeyCode = KeyCode.Space; // default value
 }
 
 public static class MyMod
