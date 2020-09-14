@@ -1,3 +1,7 @@
+<!--
+@ ID: InGameOptionsMenu
+-->
+
 Most mods allow for users to tweak values to change the way they operate. It is possible to do this via a config file, but this requires users opening some kind of text editor and to not make typos, and is not the best experience for most users.
 
 SMLHelper allows you to build an in-game options menu to allow users to toggle options at runtime, which you can then optionally save to disk.
