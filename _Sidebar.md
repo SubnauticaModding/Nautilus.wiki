@@ -29,6 +29,7 @@ _Please note that some pages are under construction and the links to them will b
 * [Texture/Sprite Utilities]
 * [Adding/Playing Audio]
 * [Config Files using Abstract Json Config class](https://github.com/SubnauticaModding/SMLHelper/wiki/Config-Files-using-Abstract-Json-Config-class)
+* [Custom Console Commands]
 * [Registering OnSave/OnQuit Actions]
 
 [Language]
