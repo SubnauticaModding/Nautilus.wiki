@@ -23,7 +23,7 @@ _Please note that some pages are under construction and the links to them will b
 * [Spawning (Where/How often/How many)]
 
 [General Utilities]
-* [In-Game Options Menu]
+* [In-Game Options Menu](https://github.com/SubnauticaModding/SMLHelper/wiki/In-Game-Options-Menu)
 * [Adding crafting recipes for other mods items](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-crafting-recipes-for-other-mods-items)
 * [Using items from other mods](https://github.com/SubnauticaModding/SMLHelper/wiki/Using-items-from-other-mods)
 * [Texture/Sprite Utilities]
