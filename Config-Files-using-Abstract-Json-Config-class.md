@@ -6,9 +6,6 @@ A common use case for mods is allowing users to customize how it operates via va
 
 SMLHelper allows you to skip most of the reinventing the wheel that often goes hand-in-hand with this very common task, with minimal boilerplate.
 
-## References
-It should go without saying that you'll need to reference `SMLHelper.dll` in your mod's class library, but you'll also need to add a reference to `Newtonsoft.Json.dll`, found in Subnautica/Below Zero's `Managed` folder.
-
 ## Setting Up a Basic Configuration File
 ### Extending ConfigFile
 SMLHelper provides the `ConfigFile` `abstract class` in the `SMLHelper.V2.Json` namespace as a base for reading/writing your own configuration files.
