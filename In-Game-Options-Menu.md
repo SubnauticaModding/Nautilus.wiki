@@ -9,7 +9,7 @@ SMLHelper allows you to build an in-game options menu to allow users to toggle o
 ## Using the Abstract `ConfigFile` Class to Automatically Generate an In-Game Options Menu (Recommended)
 Since SMLHelper 2.9 it is now possible and recommended to generate your options menu from your [`ConfigFile`](Config-Files-using-Abstract-Json-Config-class) definition, as a config file and an options menu are so often used together it makes sense to allow a simple attributes-based mark-up to automate the process of setting up a menu with reduced boilerplate.
 
-This new way generating your options menu also takes care of loading/saving values of your `ConfigFile` from/to disk for you, leaving you free to implement your mods usage of these values, not worry about whether or not they've been serialized to disk appropriately.
+This new way of generating your options menu also takes care of loading/saving values of your `ConfigFile` from/to disk for you, leaving you free to implement your mods usage of these values, not worry about whether or not they've been serialized to disk appropriately.
 
 It is still possible to define an options menu without defining a `ConfigFile` by [using the abstract `ModOptions` class to manually create a menu](#using-the-abstract-modoptions-class-to-manually-create-an-in-game-options-menu-advanced) as was common before SMLHelper 2.9, but in most cases this advanced usage is no longer necessary.
 
