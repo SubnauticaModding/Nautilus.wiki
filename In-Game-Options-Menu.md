@@ -16,7 +16,7 @@ It is still possible to define an options menu without defining a `ConfigFile` b
 ### Decorating your `ConfigFile` with Attributes
 To generate your in-game options menu from a `ConfigFile`, SMLHelper reads the [attributes](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/attributes/) of its members to determine how to generate your menu. Full documentation for the relevant attributes [can be found below](#attribute-reference).
 
-For example, the following code would indicate to SMLHelper that the field `MyInt` should be represented in the options menu under the "My Options Menu" heading as a slider named "My int slider" with a range of 0-100 inclusive:
+For example, the following code would indicate to SMLHelper that the field `MyInt` should be represented in the options menu under the "My Options Menu" heading as a slider named "My int slider" with a range of 0-50 inclusive:
 ```csharp
 using SMLHelper.V2.Json;
 using SMLHelper.V2.Options.Attributes;
