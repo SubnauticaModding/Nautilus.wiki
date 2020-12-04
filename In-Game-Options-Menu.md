@@ -46,11 +46,12 @@ using Logger = QModManager.Utility.Logger;
 [QModCore]
 public static class MyMod
 {
-    internal static MyConfig Config { get; } = OptionsPanelHandler.Main.RegisterModOptions<MyConfig>();
+    internal static MyConfig Config { get; private set; }
 
     [QModPatch]
     public static void Patch()
     {
+        Config = OptionsPanelHandler.Main.RegisterModOptions<MyConfig>();
         Logger.Log(Logger.Level.Info, "Patched successfully!");
     }
 }
