@@ -26,7 +26,7 @@ Note that with a `delegate` command, it is not possible to use optional paramete
 
 ```csharp
 using QModManager.API.ModLoading;
-using SMLHelper.V2.Commands;
+using SMLHelper.V2.Handlers;
 
 [QModCore]
 public static class MyMod
@@ -64,7 +64,7 @@ By calling `ConsoleCommandsHandler.Main.RegisterConsoleCommand(string command, T
 
 ```csharp
 using QModManager.API.ModLoading;
-using SMLHelper.V2.Commands;
+using SMLHelper.V2.Handlers;
 
 [QModCore]
 public static class MyMod
@@ -102,6 +102,7 @@ By calling `ConsoleCommandsHandler.Main.RegisterConsoleCommands(Type type)`, you
 ```csharp
 using QModManager.API.ModLoading;
 using SMLHelper.V2.Commands;
+using SMLHelper.V2.Handlers;
 
 [QModCore]
 public static class MyMod
