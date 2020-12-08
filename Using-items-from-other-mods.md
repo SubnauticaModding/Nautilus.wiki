@@ -7,7 +7,12 @@ One of the advantages of having SMLHelper manage the addition of new items and k
 
 ***
 
-##  Checking for (and using) Cross-Mod TechTypes
+## First: Check if the other mod is present
+See QModManager's [QMod Services](https://github.com/SubnauticaModding/QModManager/wiki/Get-mod-status-info-at-runtime-using-QModServices) to check if the other mod is installed.
+
+---
+
+## Next: Checking for (and using) Cross-Mod TechTypes
 
 To be able to look for a cross-mod TechType, you'll need the internal name it was registered with.  
 There's a couple of ways you can get this:
