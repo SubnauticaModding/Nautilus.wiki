@@ -11,11 +11,11 @@ A sync way for creating prefab using TechType:
 public override GameObject GetGameObject()
 {
     GameObject prefab = CraftData.GetPrefabForTechType(TechType.Fabricator);
-    GameObject resultPrefab = Object.Instantiate(prefab);
+    GameObject obj = Object.Instantiate(prefab);
 	
     // ... some prefab processing
 	
-    return resultPrefab;
+    return obj;
 }
 ```
 Same prefab in an async way:
@@ -25,11 +25,11 @@ public override IEnumerator GetGameObjectAsync(IOut<GameObject> gameObject)
     CoroutineTask<GameObject> task = CraftData.GetPrefabForTechTypeAsync(TechType.Fabricator);
     yield return task;
     GameObject prefab = task.GetResult();
-    GameObject resultPrefab = Object.Instantiate(prefab);
+    GameObject obj = Object.Instantiate(prefab);
 
     // ... some prefab processing
 
-    gameObject.Set(resultPrefab);
+    gameObject.Set(obj);
 }
 ```
 ### Sync->async using resource path
@@ -41,11 +41,11 @@ public override GameObject GetGameObject()
     // or you can use
     // GameObject prefab = UWE.PrefabDatabase.GetPrefabForFilename("Submarine/Build/CyclopsFabricator");
 
-    GameObject resultPrefab = Object.Instantiate(prefab);
+    GameObject obj = Object.Instantiate(prefab);
 
     // ... some prefab processing
 
-    return resultPrefab;
+    return obj;
 }
 ```
 Same prefab in an async way (**make sure to add ".prefab" extension**):
@@ -56,11 +56,11 @@ public override IEnumerator GetGameObjectAsync(IOut<GameObject> gameObject)
     yield return request;
     request.TryGetPrefab(out GameObject prefab);
 
-    GameObject resultPrefab = Object.Instantiate(prefab);
+    GameObject obj = Object.Instantiate(prefab);
 
     // ... some prefab processing
 
-    gameObject.Set(resultPrefab);
+    gameObject.Set(obj);
 }
 ```
 
