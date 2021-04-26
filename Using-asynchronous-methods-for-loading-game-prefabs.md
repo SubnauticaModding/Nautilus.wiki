@@ -10,12 +10,12 @@ A sync way for creating prefab using TechType:
 ```cs
 public override GameObject GetGameObject()
 {
-    GameObject prefab = CraftData.GetPrefabForTechType(TechType.Fabricator);
-    GameObject obj = Object.Instantiate(prefab);
+    GameObject originalPrefab = CraftData.GetPrefabForTechType(TechType.Fabricator);
+    GameObject resultPrefab = Object.Instantiate(originalPrefab);
 	
     // ... some prefab processing
 	
-    return obj;
+    return resultPrefab;
 }
 ```
 Same prefab in an async way:
@@ -24,12 +24,12 @@ public override IEnumerator GetGameObjectAsync(IOut<GameObject> gameObject)
 {
     CoroutineTask<GameObject> task = CraftData.GetPrefabForTechTypeAsync(TechType.Fabricator);
     yield return task;
-    GameObject prefab = task.GetResult();
-    GameObject obj = Object.Instantiate(prefab);
+    GameObject originalPrefab = task.GetResult();
+    GameObject resultPrefab = Object.Instantiate(originalPrefab);
 
     // ... some prefab processing
 
-    gameObject.Set(obj);
+    gameObject.Set(resultPrefab);
 }
 ```
 ### Sync->async using resource path
@@ -37,15 +37,15 @@ A sync way for creating prefab using resource path:
 ```cs
 public override GameObject GetGameObject()
 {
-    GameObject prefab = Resources.Load<GameObject>("Submarine/Build/CyclopsFabricator");
+    GameObject originalPrefab = Resources.Load<GameObject>("Submarine/Build/CyclopsFabricator");
     // or you can use
-    // GameObject prefab = UWE.PrefabDatabase.GetPrefabForFilename("Submarine/Build/CyclopsFabricator");
+    // GameObject originalPrefab = UWE.PrefabDatabase.GetPrefabForFilename("Submarine/Build/CyclopsFabricator");
 
-    GameObject obj = Object.Instantiate(prefab);
+    GameObject resultPrefab = Object.Instantiate(originalPrefab);
 
     // ... some prefab processing
 
-    return obj;
+    return resultPrefab;
 }
 ```
 Same prefab in an async way (**make sure to add ".prefab" extension**):
@@ -54,13 +54,13 @@ public override IEnumerator GetGameObjectAsync(IOut<GameObject> gameObject)
 {
     IPrefabRequest request = UWE.PrefabDatabase.GetPrefabForFilenameAsync("Submarine/Build/CyclopsFabricator.prefab");
     yield return request;
-    request.TryGetPrefab(out GameObject prefab);
+    request.TryGetPrefab(out GameObject originalPrefab);
 
-    GameObject obj = Object.Instantiate(prefab);
+    GameObject resultPrefab = Object.Instantiate(originalPrefab);
 
     // ... some prefab processing
 
-    gameObject.Set(obj);
+    gameObject.Set(resultPrefab);
 }
 ```
 
