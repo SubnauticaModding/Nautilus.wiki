@@ -201,6 +201,8 @@ See [`MenuAttribute`](#menuattribute), [`ToggleAttribute`](#toggleattribute) and
 | _**Properties**_ |
 | `string` Subfolder | The subfolder within the mod's folder for the `ConfigFile`. |
 
+For more information about how to implement the various menu options, see the [Example mod](https://github.com/SubnauticaModding/SMLHelper/blob/master/Example%20mod/Mod.cs#L142-L255).
+
 ## Using the Abstract `ModOptions` Class to Manually Create an In-Game Options Menu (Advanced)
 For the majority of use cases, since SMLHelper 2.9 it is no longer necessary to create a class the inherits from `ModOptions` to create a simple options menu that saves and loads values to/from disk for use in your mod. For most use cases, it is therefore recommended to [use the abstract `ConfigFile` class to automatically generate an in-game options menu](#using-the-abstract-configfile-class-to-automatically-generate-an-in-game-options-menu-recommended).
 
