@@ -7,7 +7,7 @@ _Please note that some pages are under construction and the links to them will b
 * [Items/GameObjects using Asset Classes](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-GameObjects-using-Asset-Classes)
 * [Asynchronous loading for ModPrefab](https://github.com/SubnauticaModding/SMLHelper/wiki/Using-asynchronous-methods-for-loading-game-prefabs)
 * [Custom Scanner Unlocks]
-* [Items/GameObjects to the Spawning System]
+* [Items/GameObjects to the Spawning System](https://github.com/SubnauticaModding/SMLHelper/wiki/Coordinated-Spawns)
 * [Recipes to uncraftable items]
 * [Custom Mouse Click Actions]
 
