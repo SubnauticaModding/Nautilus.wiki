@@ -97,7 +97,7 @@ public static class MyMainClass
 ***  
 
 ## SpawnInfo Class
-Provides sufficient information for the [Coordinated Spawns](https://github.com/SubnauticaModding/SMLHelper/wiki/Coordinated-Spawns) system to function.
+Provides sufficient information for the [Coordinated Spawns](https://github.com/SubnauticaModding/SMLHelper/wiki/Items-GameObjects-to-the-Spawning-System-(Coordinated-Spawns)) system to function.
 ```cs
 public struct SpawnInfo : IEquatable<SpawnInfo>
 ```
