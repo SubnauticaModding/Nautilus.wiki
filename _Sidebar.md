@@ -27,7 +27,7 @@ _Please note that some pages are under construction and the links to them will b
 * [In-Game Options Menu](https://github.com/SubnauticaModding/SMLHelper/wiki/In-Game-Options-Menu)
 * [Adding crafting recipes for other mods items](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-crafting-recipes-for-other-mods-items)
 * [Using items from other mods](https://github.com/SubnauticaModding/SMLHelper/wiki/Using-items-from-other-mods)
-* [Texture/Sprite Utilities]
+* [Texture/Sprite Utilities](https://github.com/SubnauticaModding/SMLHelper/wiki/ImageUtils-Class)
 * [Adding/Playing Audio]
 * [Config Files using Abstract Json Config class](https://github.com/SubnauticaModding/SMLHelper/wiki/Config-Files-using-Abstract-Json-Config-class)
 * [Custom Console Commands](https://github.com/SubnauticaModding/SMLHelper/wiki/Custom-Console-Commands)
