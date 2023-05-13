@@ -2,6 +2,7 @@
 @ ID: Home
 -->
 
+# THIS IS OUTDATED!
 # [CLICK HERE TO VIEW UPDATED NAUTILUS DOCUMENTATION](https://subnauticamodding.github.io/Nautilus/)
 
 ## Welcome to the official wiki for SMLHelper! (Modding Helper)
